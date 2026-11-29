@@ -527,7 +527,7 @@
 | [quiet-md](https://github.com/s1dashu/quiet-md) | ⭐2.8k — Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed. (MIT) |
 | [🎨 ArtCraft](https://github.com/storytold/artcraft) | ⭐42.5k — The IDE for artists: compose AI image/video in 2D, stage scenes in 3D, pick your own models; desktop app, Rust (Apache-2.0) |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | ⭐420 — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. (MIT) |
-| [opengame](https://github.com/nexu-io/opengame) | ⭐2.7k — The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish (Apache-2.0) |
+| [🎮 OpenGame](https://github.com/nexu-io/opengame) | ★3.1k — "The Super Game Agent", a self-styled Unity/Unreal for AI agents. Turns Claude Code, Codex, DeepSeek or Gemini into a full-stack game studio: remix and re-style playable templates (3D via three.js, voxel, anime, pixel, 9:16 ad format), automated logic checks and headless playtesting plus covers and trailers, then publish to WeChat Mini Games, TikTok or Douyin. Verified: **277 playable game folders** under `templates/games/` (README understates it as "25 built-in") and 287 catalogue templates, reported as 22 local agents. MCP-native, local-first, Node 22.18+. Apache-2.0. Created 25 Nov 2026 — very new and moving fast. |
 
 
 ## 🕸️ Web Scraping & Data Extraction
