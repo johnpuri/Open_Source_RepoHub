@@ -607,6 +607,8 @@
 | [prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | ⭐1.0k — The fast, beautiful, open-source download manager for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, crash-safe resume. (MIT) |
 | [posewear](https://github.com/atuizz/posewear) | ⭐1.9k — 姿势、服装、人像参考图库，附中英文提示词，可在浏览器里 AI 试穿 · Pose, outfit & portrait reference library with bilingual prompts and in-browser AI try-on (MIT) |
 | [MROffice](https://github.com/XinaTian/MROffice) | ⭐3.6k — MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Ex (AGPL-3.0) |
+||| [FlyDrones](https://github.com/SpikeCalls/FlyDrones) | ⭐287 — A fruit fly connectome as a drone pilot. Camera -> fly eyes -> spiking brain -> descending neurons -> drone. Live 3D demo in your browser. (MIT) |
+||| [open-3d-skills](https://github.com/Moh4696/open-3d-skills) | ⭐557 — Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude  (MIT) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -654,6 +656,8 @@
 | [AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory) | ⭐633 — AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge. (MIT) |
 | [rea-video](https://github.com/JuneYaooo/rea-video) | ⭐13.2k — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 (Apache-2.0) |
 | [InteraOne](https://github.com/InteraOne/InteraOne) | ⭐150 — ⚡ Open source, agentic alternative to Intercom & Zendesk |
+||| [human-review](https://github.com/petergyang/human-review) | ⭐1.5k — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. (MIT) |
+||| [atticus-mac](https://github.com/SaarthurR/atticus-mac) | ⭐877 — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. (MIT) |
 
 
 ## 🌐 Public APIs & Resources
