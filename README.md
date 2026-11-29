@@ -223,7 +223,7 @@
 | [🐝 minions](https://github.com/agent37-platform/minions) | ⭐652 — Mission Control for Hermes agents: one screen to create, supervise and review autonomous work (from reel DeR3K9LAq97) |
 | [📊 ppt-master](https://github.com/hugohe3/ppt-master) | ⭐56.6k — AI turns documents or topics into real native PowerPoint decks with native shapes |
 | [⛽ gastown](https://github.com/gastownhall/gastown) | Gas Town - multi-agent workspace manager |
-| [🐑 herdr](https://github.com/ogulcancelik/herdr) | agent multiplexer that lives in your terminal. |
+| [🐑 herdr](https://github.com/herdrdev/herdr) | ★53.4k — "the runtime your coding agents live on": Rust agent multiplexer that owns the terminals of Claude Code, Codex, Cursor, opencode and Grok. Agents run in a background server so work survives a detach, closed client or dropped SSH; saved layout restores after a restart (processes don't). Panes are marked working/blocked/idle so a stuck agent is obvious, several SSH machines share one window, and agents drive it via CLI + socket API to spawn panes and wait on each other. tmux-style prefix keys *and* mouse splits, plugins, one binary, no Electron. Apache-2.0. |
 | [🤖 Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | Alibaba agent framework with web-browsing (Page Agent), function calling, code interpreter, and autonomous tasks |
 | [🤖 Qwen Code](https://github.com/QwenLM/qwen-code) | Alibaba terminal coding agent — Qwen3 Coder 480B, 256K ctx (to ~1M), free tier via DashScope/OpenRouter |
 | [🤖 omniroute](https://github.com/diegosouzapw/omniroute) | Never stop coding. Free AI gateway: one endpoint, 231+ providers (50+ free), connect Claude Code, Codex, Cursor, Clin... |
