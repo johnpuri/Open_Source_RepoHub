@@ -725,6 +725,7 @@
 | [📺 Sonarr](https://github.com/Sonarr/Sonarr) | ★17.9k — Smart PVR for TV: monitors RSS for the shows you want, grabs releases, renames and files them, and upgrades quality automatically. GPL-3.0. |
 | [🎥 Radarr](https://github.com/Radarr/Radarr) | ★14.9k — The movie equivalent of Sonarr: watchlist, automatic grab, rename, file and upgrade. GPL-3.0. |
 | [🔗 Prowlarr](https://github.com/Prowlarr/Prowlarr) | ★7.7k — Indexer manager/proxy that syncs your indexers into Sonarr and Radarr in one place. GPL-3.0. |
+| [⬇️ qBittorrent](https://github.com/qbittorrent/qBittorrent) | ★42.1k — The download client that completes the media stack above: feature-rich BitTorrent client with a full web UI, RSS auto-download, sequential downloading and an API that Sonarr/Radarr drive directly. GPL-2.0-or-later (repo reports NOASSERTION). Alternate: Transmission (★15.5k), or `linuxserver/docker-qbittorrent` (★1.8k) for a ready container. |
 | [📸 immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solution. |
 | [⚡ open-compute](https://github.com/elliothux/open-compute) | ⭐1.2k — Self-hosted Cloudflare Workers-compatible platform (KV, D1, R2, Durable Objects, Queues) in one binary — Workers on your own server (Apache-2.0) |
 | [💾 9drive](https://github.com/zenhosta/9drive) | ⭐2.1k — Storage gateway pooling multiple Google Drive accounts into one virtual dashboard (Apache-2.0) |
