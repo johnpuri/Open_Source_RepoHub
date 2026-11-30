@@ -310,7 +310,7 @@
 | [LazaScope](https://github.com/kimineechan/LazaScope) | ⭐10 — Portable Windows utility that shows what a PC is doing (start-up items, running programs, connections, protections) and explains anything worth a second look in plain English. Read-only. (MIT) |
 | [portwatch-vi](https://github.com/4lwayz/portwatch-vi) | ⭐6.3k — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily. |
 | [WinePS4](https://github.com/iHaiDeeZ/WinePS4) | ⭐152 — Wine 11 on the PS4: Windows programs and games on a jailbroken PS4, as a native app (LGPL-2.1) |
-||| [jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | ⭐23.8k — LIST OF ALL MY JAILBREAKS |
+| [jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | ⭐23.8k — LIST OF ALL MY JAILBREAKS |
 
 
 ## 💻 Coding & AI Development
@@ -533,8 +533,8 @@
 | [🎨 ArtCraft](https://github.com/storytold/artcraft) | ⭐42.5k — The IDE for artists: compose AI image/video in 2D, stage scenes in 3D, pick your own models; desktop app, Rust (Apache-2.0) |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | ⭐420 — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. (MIT) |
 | [🎮 OpenGame](https://github.com/nexu-io/opengame) | ★3.1k — "The Super Game Agent", a self-styled Unity/Unreal for AI agents. Turns Claude Code, Codex, DeepSeek or Gemini into a full-stack game studio: remix and re-style playable templates (3D via three.js, voxel, anime, pixel, 9:16 ad format), automated logic checks and headless playtesting plus covers and trailers, then publish to WeChat Mini Games, TikTok or Douyin. Verified: **277 playable game folders** under `templates/games/` (README understates it as "25 built-in") and 287 catalogue templates, reported as 22 local agents. MCP-native, local-first, Node 22.18+. Apache-2.0. Created 25 Nov 2026 — very new and moving fast. |
-||| [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | ⭐10.2k — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan (GPL-3.0) |
-||| [phonebox](https://github.com/ersinkoc/phonebox) | ⭐9.2k — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang (MIT) |
+| [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | ⭐10.2k — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan (GPL-3.0) |
+| [phonebox](https://github.com/ersinkoc/phonebox) | ⭐9.2k — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -611,8 +611,8 @@
 | [prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | ⭐1.0k — The fast, beautiful, open-source download manager for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, crash-safe resume. (MIT) |
 | [posewear](https://github.com/atuizz/posewear) | ⭐1.9k — 姿势、服装、人像参考图库，附中英文提示词，可在浏览器里 AI 试穿 · Pose, outfit & portrait reference library with bilingual prompts and in-browser AI try-on (MIT) |
 | [MROffice](https://github.com/XinaTian/MROffice) | ⭐3.6k — MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Ex (AGPL-3.0) |
-||| [FlyDrones](https://github.com/SpikeCalls/FlyDrones) | ⭐287 — A fruit fly connectome as a drone pilot. Camera -> fly eyes -> spiking brain -> descending neurons -> drone. Live 3D demo in your browser. (MIT) |
-||| [open-3d-skills](https://github.com/Moh4696/open-3d-skills) | ⭐557 — Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude  (MIT) |
+| [FlyDrones](https://github.com/SpikeCalls/FlyDrones) | ⭐287 — A fruit fly connectome as a drone pilot. Camera -> fly eyes -> spiking brain -> descending neurons -> drone. Live 3D demo in your browser. (MIT) |
+| [open-3d-skills](https://github.com/Moh4696/open-3d-skills) | ⭐557 — Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude  (MIT) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -660,8 +660,8 @@
 | [AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory) | ⭐633 — AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge. (MIT) |
 | [rea-video](https://github.com/JuneYaooo/rea-video) | ⭐13.2k — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 (Apache-2.0) |
 | [InteraOne](https://github.com/InteraOne/InteraOne) | ⭐150 — ⚡ Open source, agentic alternative to Intercom & Zendesk |
-||| [human-review](https://github.com/petergyang/human-review) | ⭐1.5k — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. (MIT) |
-||| [atticus-mac](https://github.com/SaarthurR/atticus-mac) | ⭐877 — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. (MIT) |
+| [human-review](https://github.com/petergyang/human-review) | ⭐1.5k — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. (MIT) |
+| [atticus-mac](https://github.com/SaarthurR/atticus-mac) | ⭐877 — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. (MIT) |
 
 
 ## 🌐 Public APIs & Resources
@@ -815,7 +815,7 @@
 | [🎵 LastWave](https://github.com/Clash-Projects/LastWave-Native) | ⭐2.0k — Native Android YouTube Music client: ad-free streaming, algorithmic smart playlists, karaoke-synced lyrics, universal Last.fm scrobbler, offline downloads (GPL-3.0; from gittrend.io reel Des22JYgKf4) |
 | [💳 YouPI-PG](https://github.com/youpi-pg/YouPI-PG) | ⭐1.9k — Self-hosted UPI + COD payment gateway with zero per-transaction fees: drop-in script + pay button, bank SMS/email observers auto-verify payments (from reel Del85_MSK8M; formerly under zenux) |
 |---|---|
-||| [OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | ⭐862 — Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in. (AGPL-3.0) |
+| [OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | ⭐862 — Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in. (AGPL-3.0) |
 
 ## 🔧 Infrastructure & DevOps
 
