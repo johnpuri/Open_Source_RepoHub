@@ -309,6 +309,7 @@
 | [LazaScope](https://github.com/kimineechan/LazaScope) | ⭐10 — Portable Windows utility that shows what a PC is doing (start-up items, running programs, connections, protections) and explains anything worth a second look in plain English. Read-only. (MIT) |
 | [portwatch-vi](https://github.com/4lwayz/portwatch-vi) | ⭐6.3k — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily. |
 | [WinePS4](https://github.com/iHaiDeeZ/WinePS4) | ⭐152 — Wine 11 on the PS4: Windows programs and games on a jailbroken PS4, as a native app (LGPL-2.1) |
+||| [jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | ⭐23.8k — LIST OF ALL MY JAILBREAKS |
 
 
 ## 💻 Coding & AI Development
@@ -531,6 +532,8 @@
 | [🎨 ArtCraft](https://github.com/storytold/artcraft) | ⭐42.5k — The IDE for artists: compose AI image/video in 2D, stage scenes in 3D, pick your own models; desktop app, Rust (Apache-2.0) |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | ⭐420 — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. (MIT) |
 | [🎮 OpenGame](https://github.com/nexu-io/opengame) | ★3.1k — "The Super Game Agent", a self-styled Unity/Unreal for AI agents. Turns Claude Code, Codex, DeepSeek or Gemini into a full-stack game studio: remix and re-style playable templates (3D via three.js, voxel, anime, pixel, 9:16 ad format), automated logic checks and headless playtesting plus covers and trailers, then publish to WeChat Mini Games, TikTok or Douyin. Verified: **277 playable game folders** under `templates/games/` (README understates it as "25 built-in") and 287 catalogue templates, reported as 22 local agents. MCP-native, local-first, Node 22.18+. Apache-2.0. Created 25 Nov 2026 — very new and moving fast. |
+||| [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | ⭐10.2k — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan (GPL-3.0) |
+||| [phonebox](https://github.com/ersinkoc/phonebox) | ⭐9.2k — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -811,6 +814,7 @@
 | [🎵 LastWave](https://github.com/Clash-Projects/LastWave-Native) | ⭐2.0k — Native Android YouTube Music client: ad-free streaming, algorithmic smart playlists, karaoke-synced lyrics, universal Last.fm scrobbler, offline downloads (GPL-3.0; from gittrend.io reel Des22JYgKf4) |
 | [💳 YouPI-PG](https://github.com/youpi-pg/YouPI-PG) | ⭐1.9k — Self-hosted UPI + COD payment gateway with zero per-transaction fees: drop-in script + pay button, bank SMS/email observers auto-verify payments (from reel Del85_MSK8M; formerly under zenux) |
 |---|---|
+||| [OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | ⭐862 — Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in. (AGPL-3.0) |
 
 ## 🔧 Infrastructure & DevOps
 
