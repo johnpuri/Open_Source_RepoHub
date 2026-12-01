@@ -146,6 +146,7 @@
 | [hermes-browser-extension](https://github.com/abundantbeing/hermes-browser-extension) | ⭐1.4k — Browser-native side panel for Hermes Agent — connect web context to your local Hermes runtime. |
 | [scriptcat](https://github.com/scriptscat/scriptcat) | ⭐5.2k — ScriptCat, a browser extension that can execute userscript; 脚本猫，一个可以执行用户脚本的浏览器扩展 |
 | [🎨 hallmark](https://github.com/Nutlope/hallmark) | ⭐61.5k — Anti-AI-slop design skill for Claude Code, Cursor, and Codex (from sansser.ai reel DgNJdLjB5Mq) |
+| [🍋 squeezevid](https://github.com/tahayusufkomur/squeezevid-mcp) | ⭐0 (new) — Hermes plugin + MCP connector that answers **"will this video upload?"** with verified per-platform limits: Discord 20 MB free (target 19 MB @720p), WhatsApp 64–100 MB (target 60 MB), Gmail 25 MB (target 10 MB), TikTok ~72 MB on Android vs 287 MB on iOS (target 72 MB so it works everywhere), Instagram Reels ~650 MB, X free tier 512 MB / 2 min 20 s, Telegram 2 GB free. Also plans target-size bitrate and builds shell-safe 1-pass/2-pass FFmpeg commands. **Endpoints independently curl-tested** — `get_platform_upload_limits` returns all 7 platforms live. MIT, catalog `1.0.0 @ 9fc01b1b`, needs `hermes >=0.21.6`; hosted-only with no local runtime code, but the package self-declares `trust: untrusted` and the remote tool inventory is **not covered by the pinned SHA**. Install: `hermes plugins install squeezevid --enable`. From reel DgUPkN1tAnk |
 |---|---|
 
 ## 🤖 AI Agents & Frameworks
@@ -311,7 +312,7 @@
 | [portwatch-vi](https://github.com/4lwayz/portwatch-vi) | ⭐6.3k — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily. |
 | [WinePS4](https://github.com/iHaiDeeZ/WinePS4) | ⭐152 — Wine 11 on the PS4: Windows programs and games on a jailbroken PS4, as a native app (LGPL-2.1) |
 | [jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | ⭐23.8k — LIST OF ALL MY JAILBREAKS |
-||| [mandy](https://github.com/ProjectLeonida/mandy) | ⭐4.0k — A continuation of Leonida, the Xbox > PC port interface for GTA VI (GPL-3.0) |
+| [mandy](https://github.com/ProjectLeonida/mandy) | ⭐4.0k — A continuation of Leonida, the Xbox > PC port interface for GTA VI (GPL-3.0) |
 
 
 ## 💻 Coding & AI Development
@@ -536,7 +537,7 @@
 | [🎮 OpenGame](https://github.com/nexu-io/opengame) | ★3.1k — "The Super Game Agent", a self-styled Unity/Unreal for AI agents. Turns Claude Code, Codex, DeepSeek or Gemini into a full-stack game studio: remix and re-style playable templates (3D via three.js, voxel, anime, pixel, 9:16 ad format), automated logic checks and headless playtesting plus covers and trailers, then publish to WeChat Mini Games, TikTok or Douyin. Verified: **277 playable game folders** under `templates/games/` (README understates it as "25 built-in") and 287 catalogue templates, reported as 22 local agents. MCP-native, local-first, Node 22.18+. Apache-2.0. Created 25 Nov 2026 — very new and moving fast. |
 | [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | ⭐10.2k — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan (GPL-3.0) |
 | [phonebox](https://github.com/ersinkoc/phonebox) | ⭐9.2k — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang (MIT) |
-||| [Wiretap](https://github.com/aixisstudio/Wiretap) | ⭐893 — The firewall that knows whether YOU were there when data left. Presence-correlated exfiltration detection, flow DNA, kill-chain correlation, tamper-evident forensics — local-first, 8 languages. / Le p (AGPL-3.0) |
+| [Wiretap](https://github.com/aixisstudio/Wiretap) | ⭐893 — The firewall that knows whether YOU were there when data left. Presence-correlated exfiltration detection, flow DNA, kill-chain correlation, tamper-evident forensics — local-first, 8 languages. / Le p (AGPL-3.0) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -664,13 +665,14 @@
 | [InteraOne](https://github.com/InteraOne/InteraOne) | ⭐150 — ⚡ Open source, agentic alternative to Intercom & Zendesk |
 | [human-review](https://github.com/petergyang/human-review) | ⭐1.5k — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. (MIT) |
 | [atticus-mac](https://github.com/SaarthurR/atticus-mac) | ⭐877 — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. (MIT) |
-||| [clipy](https://github.com/clipy-recorder/clipy) | ⭐1.8k — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. (Apache-2.0) |
+| [clipy](https://github.com/clipy-recorder/clipy) | ⭐1.8k — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. (Apache-2.0) |
 
 
 ## 🌐 Public APIs & Resources
 
 | Resource | Description |
 |---|---|
+| [🧭 FMHY](https://github.com/fmhy/FMHY) | ★15.7k — **FreeMediaHeckYeah**, the largest hand-curated index of free stuff on the internet: adblocking/privacy, AI, gaming, reading, downloading, streaming and more, maintained as a community wiki at fmhy.net rather than a code project (no licence file — it is a content list, not software). 1.2k forks, 0 open issues; edits land in the companion `fmhy/edit` repo (★13.1k). Useful as a discovery index, but links point off-site and some categories are legally grey — no code to audit. From reel DevT5cUJeuu |
 | [📦 public-apis](https://github.com/public-apis/public-apis) | Massive curated list of free public APIs |
 | [🔓 unsecuredapikeys.com](https://unsecuredapikeys.com/) | Directory of exposed/test API keys for research |
 | [🌐 publicapis.dev](https://publicapis.dev/) | Searchable public API directory with categorized listing |
@@ -743,6 +745,7 @@
 | [🔎 searxng](https://github.com/searxng/searxng) | SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Use... |
 | [🎮 romm](https://github.com/rommapp/romm) | A beautiful, powerful, self-hosted rom manager and player. |
 | [🔧 lan-mouse](https://github.com/feschber/lan-mouse) | mouse & keyboard sharing via LAN |
+| [🖥️ TwinDesk](https://github.com/InukaAsith/TwinDesk) | ★5.2k — One keyboard, mouse and clipboard across **Mac, Windows, Linux, Android, iOS/iPadOS and any browser**: push the cursor off one screen's edge and it continues on the next machine, drag files across that edge, copy/paste between them, and open another computer's apps in windows on yours. Phones are full peers, not notification mirrors — calls, texts, notifications, camera-as-webcam and remote control. An open alternative to Synergy, KVM-alikes, Phone Link, KDE Connect and Intel Unison in one GPL-3.0 app (Electron/JavaScript). No account, no cloud; **no shared network needed** and an iPhone or iPad can join with no app at all by opening `twindesk.local` in Safari. v3.2.1 ships .dmg (Apple-silicon + Intel), .exe (incl. Windows-on-ARM), AppImage, .deb, Arch, APK (incl. FullKVM build) and an AltStore source. From reel DgZlX1ltsRN |
 | [🔧 documentdb](https://github.com/documentdb/documentdb) | MongoDB-compatible database engine for cloud-native and open-source workloads. Built for scalability, performance, an... |
 | [☁️ Cloudflare AI](https://github.com/cloudflare/ai) | ⭐1.1k — Ecosystem for AI on Cloudflare — Workers AI + AI Gateway + AI Search + Vectorize — Vercel/TanStack AI SDK providers, chat/image/embeddings/TTS/reranking, gateway caching/fallback |
 | [📧 Cloudflare Agentic Inbox](https://github.com/cloudflare/agentic-inbox) | ⭐7.8k — Autonomous AI email client running on Cloudflare Workers — catch-all receiving, full-text search, AI reply drafting |
@@ -926,8 +929,8 @@
 | [🔬 LangWatch](https://github.com/langwatch/langwatch) | ⭐4.9k — Open-source LLM agent observability & evals — trace, test, and evaluate agents; Apache-2.0 (from reel/p Dd7ykrhDr9b) |
 | [🔗 auto-ontology](https://github.com/NVIDIA/auto-ontology) | ⭐14.0k — NVIDIA Python framework that auto-infers semantic, graph-based relationships across datasets (Apache-2.0) (from carousel Df934_WH2mt) |
 |---|---|
-||| [opera](https://github.com/MaestroAI-Company/opera) | ⭐28 — Open-source private AI assistant for Android, Windows, macOS and Linux. Runs on your own hardware with on-device models, Google AI Core or Ollama. No server, no tracking. (AGPL-3.0) |
-||| [Valen](https://github.com/Valen-Team/Valen) | ⭐949 — Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, (Apache-2.0) |
+| [opera](https://github.com/MaestroAI-Company/opera) | ⭐28 — Open-source private AI assistant for Android, Windows, macOS and Linux. Runs on your own hardware with on-device models, Google AI Core or Ollama. No server, no tracking. (AGPL-3.0) |
+| [Valen](https://github.com/Valen-Team/Valen) | ⭐949 — Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, (Apache-2.0) |
 
 
 <div align="center">
