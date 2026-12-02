@@ -313,7 +313,7 @@
 | [WinePS4](https://github.com/iHaiDeeZ/WinePS4) | ⭐152 — Wine 11 on the PS4: Windows programs and games on a jailbroken PS4, as a native app (LGPL-2.1) |
 | [jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | ⭐23.8k — LIST OF ALL MY JAILBREAKS |
 | [mandy](https://github.com/ProjectLeonida/mandy) | ⭐4.0k — A continuation of Leonida, the Xbox > PC port interface for GTA VI (GPL-3.0) |
-||| [AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐81.5k — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐81.5k — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r |
 
 
 ## 💻 Coding & AI Development
@@ -540,8 +540,8 @@
 | [VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | ⭐10.2k — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan (GPL-3.0) |
 | [phonebox](https://github.com/ersinkoc/phonebox) | ⭐9.2k — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang (MIT) |
 | [Wiretap](https://github.com/aixisstudio/Wiretap) | ⭐893 — The firewall that knows whether YOU were there when data left. Presence-correlated exfiltration detection, flow DNA, kill-chain correlation, tamper-evident forensics — local-first, 8 languages. / Le p (AGPL-3.0) |
-||| [Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp) | ⭐1.0k — Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA,  (MIT) |
-||| [WacOS](https://github.com/renzyxx/WacOS) | ⭐2.0k — A macOS-style desktop shell for Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++. |
+| [Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp) | ⭐1.0k — Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA,  (MIT) |
+| [WacOS](https://github.com/renzyxx/WacOS) | ⭐2.0k — A macOS-style desktop shell for Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++. |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -620,7 +620,7 @@
 | [MROffice](https://github.com/XinaTian/MROffice) | ⭐3.6k — MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Ex (AGPL-3.0) |
 | [FlyDrones](https://github.com/SpikeCalls/FlyDrones) | ⭐287 — A fruit fly connectome as a drone pilot. Camera -> fly eyes -> spiking brain -> descending neurons -> drone. Live 3D demo in your browser. (MIT) |
 | [open-3d-skills](https://github.com/Moh4696/open-3d-skills) | ⭐557 — Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude  (MIT) |
-||| [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ⭐2.9k — A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. (MIT) |
+| [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ⭐2.9k — A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. (MIT) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -936,7 +936,7 @@
 |---|---|
 | [opera](https://github.com/MaestroAI-Company/opera) | ⭐28 — Open-source private AI assistant for Android, Windows, macOS and Linux. Runs on your own hardware with on-device models, Google AI Core or Ollama. No server, no tracking. (AGPL-3.0) |
 | [Valen](https://github.com/Valen-Team/Valen) | ⭐949 — Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, (Apache-2.0) |
-||| [Tracely-ai](https://github.com/jwuthri-cloud/Tracely-ai) | ⭐847 — Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable. (MIT) |
+| [Tracely-ai](https://github.com/jwuthri-cloud/Tracely-ai) | ⭐847 — Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable. (MIT) |
 
 
 <div align="center">
