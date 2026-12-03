@@ -672,7 +672,8 @@
 | [rea-video](https://github.com/JuneYaooo/rea-video) | ⭐13.2k — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。 (Apache-2.0) |
 | [InteraOne](https://github.com/InteraOne/InteraOne) | ⭐150 — ⚡ Open source, agentic alternative to Intercom & Zendesk |
 | [human-review](https://github.com/petergyang/human-review) | ⭐1.5k — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. (MIT) |
-| [atticus-mac](https://github.com/SaarthurR/atticus-mac) | ⭐877 — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. (MIT) |
+| [atticus-mac](https://github.com/SaarthurR/atticus-mac) | ⭐923 — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. (MIT) |
+| [atticus-windows](https://github.com/FindlayHi/atticus-windows) | ⭐36 — Community Windows port of Atticus. Same hold-to-talk voice control (apps, windows, screen reading) on a ChatGPT/Claude plan, no API key. Early: last pushed 2026-10-14, 0 releases. (MIT) |
 | [clipy](https://github.com/clipy-recorder/clipy) | ⭐1.8k — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. (Apache-2.0) |
 ||| [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | ⭐3.8k — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (MIT) |
 
