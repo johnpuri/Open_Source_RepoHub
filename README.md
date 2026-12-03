@@ -544,6 +544,7 @@
 | [Wiretap](https://github.com/aixisstudio/Wiretap) | ⭐893 — The firewall that knows whether YOU were there when data left. Presence-correlated exfiltration detection, flow DNA, kill-chain correlation, tamper-evident forensics — local-first, 8 languages. / Le p (AGPL-3.0) |
 | [Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp) | ⭐1.0k — Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA,  (MIT) |
 | [WacOS](https://github.com/renzyxx/WacOS) | ⭐2.0k — A macOS-style desktop shell for Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++. |
+||| [awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | ⭐1.7k — Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -673,6 +674,7 @@
 | [human-review](https://github.com/petergyang/human-review) | ⭐1.5k — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. (MIT) |
 | [atticus-mac](https://github.com/SaarthurR/atticus-mac) | ⭐877 — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk. (MIT) |
 | [clipy](https://github.com/clipy-recorder/clipy) | ⭐1.8k — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. (Apache-2.0) |
+||| [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | ⭐3.8k — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (MIT) |
 
 
 ## 🌐 Public APIs & Resources
@@ -939,6 +941,8 @@
 | [opera](https://github.com/MaestroAI-Company/opera) | ⭐28 — Open-source private AI assistant for Android, Windows, macOS and Linux. Runs on your own hardware with on-device models, Google AI Core or Ollama. No server, no tracking. (AGPL-3.0) |
 | [Valen](https://github.com/Valen-Team/Valen) | ⭐949 — Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, (Apache-2.0) |
 | [Tracely-ai](https://github.com/jwuthri-cloud/Tracely-ai) | ⭐847 — Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable. (MIT) |
+||| [openvino](https://github.com/openvinotoolkit/openvino) | ⭐13.7k — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference (Apache-2.0) |
+||| [opensre](https://github.com/Tracer-Cloud/opensre) | ⭐17.8k — The open-source agent for CI/CD reliability. (Apache-2.0) |
 
 
 <div align="center">
