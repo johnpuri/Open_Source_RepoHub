@@ -944,8 +944,8 @@
 | [Tracely-ai](https://github.com/jwuthri-cloud/Tracely-ai) | ⭐847 — Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable. (MIT) |
 | [openvino](https://github.com/openvinotoolkit/openvino) | ⭐13.7k — OpenVINO™ is an open source toolkit for optimizing and deploying AI inference (Apache-2.0) |
 | [opensre](https://github.com/Tracer-Cloud/opensre) | ⭐17.8k — The open-source agent for CI/CD reliability. (Apache-2.0) |
-||| [agoragentic-desktop](https://github.com/Agoragentic/agoragentic-desktop) | ⭐8 — Agoragentic Desktop — a local agent workspace for Windows and macOS. (Apache-2.0) |
-||| [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐48.9k — A community-supported supercharged document management system: scan, index and archive all your documents (GPL-3.0) |
+| [agoragentic-desktop](https://github.com/Agoragentic/agoragentic-desktop) | ⭐8 — Agoragentic Desktop — a local agent workspace for Windows and macOS. (Apache-2.0) |
+| [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐48.9k — A community-supported supercharged document management system: scan, index and archive all your documents (GPL-3.0) |
 
 
 <div align="center">
