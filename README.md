@@ -149,7 +149,6 @@
 | [🧩 21st MCP](https://github.com/21st-dev/magic-mcp) | ⭐6.7k — Search **10,000+ React/Tailwind components and templates** and pull them straight into Claude Code, Cursor, Codex, Windsurf or VS Code. ⚠️ **The repo is now a compatibility proxy**: Magic MCP was replaced by the unified *21st MCP*, installed via `npx @21st-dev/cli@latest init --client claude` (also cursor, codex, vscode, windsurf), or added as a plain HTTP MCP server at `https://21st.dev/api/mcp`. ⚠️ **It is not key-free** — you need a free-tier 21st.dev API key, and **all old Magic API keys were reset** and no longer work anywhere. Old `@21st-dev/magic` configs keep running through the proxy. ISC, TypeScript. From reel Dgc2pEQAIr2 |
 | [📐 Hairline](https://github.com/lucasmarkes/hairline) | ⭐4.3k — **33 isometric line figures that answer the pointer** — delicate SVG line drawings that react to cursor position, for React or anything with a DOM. This is the *animation* one from the reel, **not** the similarly-named finance component library (`Hubertformin/hairline`, ★1). `npm i @lucasmarkes/hairline` (v0.5.1, 6 releases), MIT, TypeScript, topics `isometric`/`svg`/`shadcn`. ⚠️ The reel calls it one of *"5 Claude plugins"* — it is **not a plugin**: it is a standalone npm/SVG component package with no Claude or MCP integration, so the agent will not reach for it by itself. From reel Dgc2pEQAIr2 |
 | [🍋 squeezevid](https://github.com/tahayusufkomur/squeezevid-mcp) | ⭐0 (new) — Hermes plugin + MCP connector that answers **"will this video upload?"** with verified per-platform limits: Discord 20 MB free (target 19 MB @720p), WhatsApp 64–100 MB (target 60 MB), Gmail 25 MB (target 10 MB), TikTok ~72 MB on Android vs 287 MB on iOS (target 72 MB so it works everywhere), Instagram Reels ~650 MB, X free tier 512 MB / 2 min 20 s, Telegram 2 GB free. Also plans target-size bitrate and builds shell-safe 1-pass/2-pass FFmpeg commands. **Endpoints independently curl-tested** — `get_platform_upload_limits` returns all 7 platforms live. MIT, catalog `1.0.0 @ 9fc01b1b`, needs `hermes >=0.21.6`; hosted-only with no local runtime code, but the package self-declares `trust: untrusted` and the remote tool inventory is **not covered by the pinned SHA**. Install: `hermes plugins install squeezevid --enable`. From reel DgUPkN1tAnk |
-|---|---|
 
 ## 🤖 AI Agents & Frameworks
 
@@ -827,10 +826,10 @@
 | [⬇️ cobalt](https://github.com/imputnet/cobalt) | ⭐44.9k — Save what you love — video/audio downloader supporting hundreds of sites, no ads or tracking, self-hostable (AGPL-3.0; from artificialzone post DeT7Qt2DVWW) |
 | [📊 NocoDB](https://github.com/nocodb/nocodb) | ⭐65.3k — Open-source Airtable alternative — turn any database into a smart spreadsheet/database app, self-hosted (from lindsay.ai reel Deb3e1_Ai1W). ⚠️ **Sustainable Use License** (open-core, not OSI) — read terms before reselling (from reel Dd4EKiTtJvn) |
 | [📈 Sellbird](https://github.com/ethanplusai/sellbird) | ★7.7k — **Renamed from Harvey** (Nov 2026; `ethanplusai/harvey` redirects here, verified). Autonomous AI sales agent on your Claude Pro/Max or ChatGPT-Codex plan — **no API key, no per-token billing** — finds companies via OpenStreetMap (free), reads their sites for buying signals, finds the decision maker, verifies the email, writes a personalised cold sequence from your own Gmail/M365/SMTP, and drafts replies. **v0.5.0** (25 Nov 2026) runs *inside* Claude Code, Claude desktop and Codex via `sellbird connect`, so you ask the agent "what needs sending?" instead of using a UI. Everything queued for human approval before sending; honours opt-outs; runs locally. ⚠️ **AGPL-3.0** (not MIT — a network-service fork must publish its source); Python 3.11+, 25 MB. Free discovery is OSM, paid sources ~$0.37/1k. 1,617 forks, 114 open issues. |
+| [📈 Freqtrade](https://github.com/freqtrade/freqtrade) | ⭐57.6k — Free open-source **crypto trading bot** in Python, controlled via Telegram or built-in WebUI. **Backtesting, plotting, money management and ML strategy optimization** (`hyperopt`), plus **FreqAI** which self-trains adaptive models on live exchange data. Dry-run mode to trade with no money, SQLite persistence, whitelist/blacklist pairlists, fiat P/L, `lookahead-analysis` and `recursive-analysis` to catch self-deceiving backtests. **Spot:** Binance, Bitget, Bybit (+EU), Gate (+EU), Kraken, OKX/MyOKX, HTX, BingX, Hyperliquid (DEX), community-tested Bitvavo/Kucoin; **Futures:** Binance, Bitget, Bybit, Gate, Kraken, OKX, Hyperliquid. Peer-reviewed in JOSS (DOI 10.21105/joss.04864). Release **2026.11** (30 Nov 2026), default branch `develop`. ⚠️ Authors state **educational purposes only** — always start in Dry-Run; needs real Python skill to write strategies. (GPL-3.0) |
 | [▶️ Invidious](https://github.com/NWY-jkk/invidious) | ⭐25.5k — Alternative privacy-first front-end to YouTube, self-hostable (from lindsay.ai reel DejR-hTDDA8) |
 | [🎵 LastWave](https://github.com/Clash-Projects/LastWave-Native) | ⭐2.0k — Native Android YouTube Music client: ad-free streaming, algorithmic smart playlists, karaoke-synced lyrics, universal Last.fm scrobbler, offline downloads (GPL-3.0; from gittrend.io reel Des22JYgKf4) |
 | [💳 YouPI-PG](https://github.com/youpi-pg/YouPI-PG) | ⭐1.9k — Self-hosted UPI + COD payment gateway with zero per-transaction fees: drop-in script + pay button, bank SMS/email observers auto-verify payments (from reel Del85_MSK8M; formerly under zenux) |
-|---|---|
 | [OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | ⭐862 — Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in. (AGPL-3.0) |
 
 ## 🔧 Infrastructure & DevOps
@@ -862,7 +861,6 @@
 | [best-cf-ips](https://github.com/LancelotRar/best-cf-ips) | ⭐635 — 为多个公开或开源Cloudflare优选IP项目进行聚合&去重&加国家区域标注&加旗帜 Unicode，每3小时更新 |
 | [🔄 Dagu](https://github.com/dagucloud/dagu) | ⭐4.3k — Self-hostable workflow orchestrator (DAG engine, web UI, no DB required) for teams whose main work isn't orchestration; GPL-3.0 (from reel/p Dd7ykrhDr9b) |
 | [🐸 Pullfrog](https://github.com/pullfrog/pullfrog) | ⭐1.3k — Model-agnostic BYOK GitHub bot that runs in GitHub Actions — PR review/fix automation, no vendor lock-in; MIT (from reel/p Dd7ykrhDr9b) |
-|---|---|
 
 ## 🛡️ Security & Pentesting
 
@@ -885,7 +883,6 @@
 | [MailAccess](https://github.com/KatrielMoses/MailAccess) | ⭐677 — Free email OSINT tool, 2500+ platforms, identity clustering, breach detection. No API keys required. pip install mailaccess |
 | [awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) | ⭐2.2k — OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more. |
 | [🕵️ flowsint](https://github.com/reconurge/flowsint) | ⭐8.8k — Modern visual graph-based OSINT investigation, reconnaissance, and intelligence analysis platform |
-|---|---|
 
 ## 🧠 ML Models & Training
 
@@ -938,7 +935,6 @@
 | [⚡ Laya MLX](https://github.com/mizorewww/laya-mlx) | ⭐6.6k — Open-weight decision model for Apple Silicon — routes requests like refunds to billing in ~13ms, one pip install, no cloud (from reel Dd1F7meCvdk) |
 | [🔬 LangWatch](https://github.com/langwatch/langwatch) | ⭐4.9k — Open-source LLM agent observability & evals — trace, test, and evaluate agents; Apache-2.0 (from reel/p Dd7ykrhDr9b) |
 | [🔗 auto-ontology](https://github.com/NVIDIA/auto-ontology) | ⭐14.0k — NVIDIA Python framework that auto-infers semantic, graph-based relationships across datasets (Apache-2.0) (from carousel Df934_WH2mt) |
-|---|---|
 | [opera](https://github.com/MaestroAI-Company/opera) | ⭐28 — Open-source private AI assistant for Android, Windows, macOS and Linux. Runs on your own hardware with on-device models, Google AI Core or Ollama. No server, no tracking. (AGPL-3.0) |
 | [Valen](https://github.com/Valen-Team/Valen) | ⭐949 — Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, (Apache-2.0) |
 | [Tracely-ai](https://github.com/jwuthri-cloud/Tracely-ai) | ⭐847 — Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them into replayable regression tests, and block PRs that regress. Self-hostable. (MIT) |
