@@ -377,7 +377,7 @@
 | [📝 markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. |
 | [🟢 node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ |
 | [🦀 rust](https://github.com/rust-lang/rust) | Empowering everyone to build reliable and efficient software. |
-| [⭐ awesome-design-md](https://github.com/voltagent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding a... |
+| [⭐ awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐133.1k — Plain-text DESIGN.md design systems that coding agents read before writing UI (palette + hex, type scale, spacing, shadows, do/don't, responsive rules). **134 DESIGN.md files** across 134 brands (Anthropic, OpenAI, Stripe, Linear, Vercel, Apple, Tesla, Ferrari; retro Dell 1996 / Nintendo 2001). Drop one in your repo root. **Caveat: only ~50 brands ship the file in-repo — 83 entries link out to the paid getdesign.md site, and the caption's "one-line command" does not exist in the README.** (MIT) |
 | [🧠 nanogpt](https://github.com/karpathy/nanogpt) | The simplest, fastest repository for training/finetuning medium-sized GPTs. |
 | [🔧 openspec](https://github.com/fission-ai/openspec) | Spec-driven development (SDD) for AI coding assistants. |
 | [🔧 ai-for-beginners](https://github.com/microsoft/ai-for-beginners) | 12 Weeks, 24 Lessons, AI for All! |
