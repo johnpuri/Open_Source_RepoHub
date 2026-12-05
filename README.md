@@ -544,6 +544,7 @@
 | [Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp) | ⭐1.0k — Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites — search with real screenshots, pull design DNA,  (MIT) |
 | [WacOS](https://github.com/renzyxx/WacOS) | ⭐2.0k — A macOS-style desktop shell for Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++. |
 | [awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | ⭐1.7k — Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, (MIT) |
+||| [GymMane](https://github.com/InlitX/GymMane) | ⭐2.1k — Offline gym log for Android. No account, no ads, no internet. (GPL-3.0) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -623,6 +624,7 @@
 | [FlyDrones](https://github.com/SpikeCalls/FlyDrones) | ⭐287 — A fruit fly connectome as a drone pilot. Camera -> fly eyes -> spiking brain -> descending neurons -> drone. Live 3D demo in your browser. (MIT) |
 | [open-3d-skills](https://github.com/Moh4696/open-3d-skills) | ⭐557 — Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude  (MIT) |
 | [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ⭐2.9k — A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. (MIT) |
+||| [AgentVerse-OS](https://github.com/agentverse-os/AgentVerse-OS) | ⭐1.2k — Personal cloud OS for a developer and their AI agents on a single server. One-command install on Ubuntu, then everything in the browser: a windowed desktop, isolated workspaces with VS Code, Claude Co (Apache-2.0) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -942,6 +944,8 @@
 | [opensre](https://github.com/Tracer-Cloud/opensre) | ⭐17.8k — The open-source agent for CI/CD reliability. (Apache-2.0) |
 | [agoragentic-desktop](https://github.com/Agoragentic/agoragentic-desktop) | ⭐8 — Agoragentic Desktop — a local agent workspace for Windows and macOS. (Apache-2.0) |
 | [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐48.9k — A community-supported supercharged document management system: scan, index and archive all your documents (GPL-3.0) |
+||| [coco](https://github.com/coco-research/coco) | ⭐357 — Coco Super Intelligence: agent skills, slash commands and subagents for Claude Code, Cursor and Codex. One command installs them into the tool you already use. (Apache-2.0) |
+||| [open-vetta](https://github.com/openvetta/open-vetta) | ⭐585 — Open-source, local-first AI agent for real work. (Apache-2.0) |
 
 
 <div align="center">
