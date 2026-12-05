@@ -97,7 +97,7 @@
 | [🔧 skills](https://github.com/davidondrej/skills) | access to david ondrej's personal agent skills |
 | [📊 Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) | 68 battle-tested product-management frameworks (opportunity-solution trees, PRDs) as agent skills for Claude Code / Cowork |
 | [🎬 clipify](https://github.com/louisedesadeleer/clipify) | Claude skill to transform long-form videos into social-ready clips |
-| [🎨 UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI skill providing design intelligence and UI/UX guidelines |
+| [🎨 UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ⭐159.3k — AI **skill** giving coding agents design intelligence for professional UI/UX across platforms: styles, palettes and font pairings on tap, so generated interfaces stop looking generic. Named "ui-ux-pro-max UX Lead" in the 42 Claude add-ons carousel (MIT) |
 | [🌍 scroll-world](https://github.com/oso95/scroll-world) | Agent skill that turns any brand into a scrollable, scroll-scrubbed 3D world landing page |
 | [🏗️ Archify](https://github.com/tt-a1i/archify) | Any-agent skill: generate beautiful architecture diagrams with dark/light themes and PNG/JPEG/WebP/SVG export |
 | [📄 resume-tailoring-skill (amanattar)](https://github.com/amanattar/resume-tailoring-skill) | Claude skill for AI-powered resume customization |
@@ -173,7 +173,7 @@
 | [🎮 highball](https://github.com/gauthierpiarrette/highball) | ⭐571 — Run Windows games on Apple Silicon, free and open source with a compatibility database |
 | [🪟 Win11Debloat](https://github.com/Raphire/Win11Debloat) | ⭐62.2k — PowerShell script that strips Windows 11 of preinstalled apps, telemetry, Copilot/Recall, and the ads Microsoft sprinkles through the OS — take the defaults or pick from the list, fully reversible (MIT; from 🔓 debloat carousel De_70UnCtez) |
 | [🍎 MacDock](https://github.com/gadgetcue/MacDock) | ⭐139 — macOS-style desktop shell for Windows 11: dock, menu bar, Mission Control, Launchpad, Spotlight, folder fans and minimized-window tiles. C#/WinForms, builds with the compiler that already ships in Windows (no SDK, no admin). ~15 MB RAM, idle CPU down 45% in v2.3, no account and no telemetry. **No LICENSE file in the repo despite the "free & open source" billing — treat as source-available only** (from carousel Df8m-52iHEC) |
-| [⚡ Superpowers](https://github.com/obra/superpowers) | Composable agentic skills framework for formal engineering processes |
+| [⚡ Superpowers](https://github.com/obra/superpowers) | ⭐333.2k — Composable **agentic skills framework** + formal software-development methodology for Claude Code: brainstorm and plan before writing code, TDD loops, subagent dispatch, systematic debugging. Named "Superpowers Planner" in the 42 Claude add-ons carousel (MIT) |
 | [🦙 LlamaIndex](https://github.com/run-llama/llama_index) | Leading data framework for building agentic RAG applications |
 | [🖥️ DeepSeek Harness Desktop](https://github.com/anywhere-labs/deepseek-harness-desktop) | ⭐13.5k — Desktop app for DeepSeek Harness (DSH) — runs plugins locally as native app, no terminal, Win/macOS, 609 forks |
 | [🧩 FrontierAgent](https://github.com/ApodexAI/FrontierAgent) | ⭐4.3k — Apodex agent framework (from reel DdjRMHHhhUx): native CLI TUI, ReAct + Agent Team modes, up to 150 parallel agents for deep research, Apache-2.0 |
@@ -212,7 +212,7 @@
 | [🔥 firecrawl](https://github.com/firecrawl/firecrawl) | ⭐198.9k — Turn entire websites into LLM-ready markdown or structured data with crawl, scrape, search, and native MCP server integration |
 | [🤖 claude-code](https://github.com/anthropics/claude-code) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code fast... |
 | [🤖 cc-switch](https://github.com/farion1231/cc-switch) | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. ... |
-| [🤖 graphify](https://github.com/graphify-labs/graphify) | AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL ... |
+| [🤖 graphify](https://github.com/graphify-labs/graphify) | ⭐157.4k — Turns any codebase — with its docs, SQL schemas, configs and **PDFs** — into a queryable knowledge graph via a `/graphify` command. Works with Claude Code, Codex, OpenCode, Cursor, Gemini CLI. Named "graphify Code Mapper" in the 42 Claude add-ons carousel (Apache-2.0) |
 | [🦔 ponytail](https://github.com/dietrichgebert/ponytail) | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 | [🤖 understand-anything](https://github.com/egonex-ai/understand-anything) | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, a... |
 | [🧭 Open Deep Research](https://github.com/langchain-ai/open_deep_research) | Official LangChain deep research graph — planner/researcher/supervisor workflow with citations, MIT |
@@ -343,7 +343,7 @@
 | [🔓 free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Collection of alternative tools for open-source Claude workflows |
 | [📦 Everything Claude Code](https://github.com/affaan-m/everything-claude-code) | Comprehensive configuration framework and skill system for AI coding agents |
 | [🎮 universal-modder](https://github.com/rehan-remade/universal-modder) | ⭐8.5k — Point any AI coding agent at PC games you own: skills, tools and knowledge base to build/test mods (Doom-in-Skyrim in ~1hr); MIT, Discord community (from @lumen_arcade carousel DeexTgFif7T) |
-| [📚 gstack](https://github.com/garrytan/gstack) | Garry Tan's curated stack of developer tools and AI services |
+| [📚 gstack](https://github.com/garrytan/gstack) | ⭐142.6k — Garry Tan's Claude Code stack: **review, QA, a destructive-command guard and PRs that carry their own evidence**, so you can ship agent-written code you actually trust. Ships dev-team roles (reviewer, QA, shipper) in one install. Named "gstack Dev Team" in the 42 Claude add-ons carousel (MIT) |
 | [🐙 GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP bridge for interacting with GitHub repositories and APIs |
 | [🔌 mcptoon](https://github.com/activeing123/mcptoon) | ⭐355 — One zero-dependency 342KB CLI for every MCP server and agent skill: token-optimized for coding agents (from gittrend.io reel Demkg_Xgmmz) |
 | [📓 Notion MCP Server](https://github.com/makenotion/notion-mcp-server) | ⭐4.6k — Official MCP server for reading, writing, and searching Notion workspaces, pages, and databases |
