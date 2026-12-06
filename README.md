@@ -27,6 +27,7 @@
 - [🌍 Diversity in Open Source](#-diversity-in-open-source)
 - [💼 Portfolio & Career Tools](#-portfolio--career-tools)
 - [🏠 Self-Hosted Services](#-self-hosted-services)
+- [🏡 Real Estate & Property Tech](#-real-estate--property-tech)
 - [🔧 Infrastructure & DevOps](#-infrastructure--devops)
 - [🛡️ Security & Pentesting](#-security--pentesting)
 - [🧠 ML Models & Training](#-ml-models--training)
@@ -838,6 +839,25 @@
 | [🎵 LastWave](https://github.com/Clash-Projects/LastWave-Native) | ⭐2.0k — Native Android YouTube Music client: ad-free streaming, algorithmic smart playlists, karaoke-synced lyrics, universal Last.fm scrobbler, offline downloads (GPL-3.0; from gittrend.io reel Des22JYgKf4) |
 | [💳 YouPI-PG](https://github.com/youpi-pg/YouPI-PG) | ⭐1.9k — Self-hosted UPI + COD payment gateway with zero per-transaction fees: drop-in script + pay button, bank SMS/email observers auto-verify payments (from reel Del85_MSK8M; formerly under zenux) |
 | [OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | ⭐862 — Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in. (AGPL-3.0) |
+
+## 🏡 Real Estate & Property Tech
+
+> Open-source tools for finding deals, tracking listings, managing rentals and underwriting property.
+
+| Project | Description |
+|---|---|
+| [🏡 HomeHarvest](https://github.com/ZacharyHampton/HomeHarvest) | ⭐772 — Python library pulling **US property data in MLS style**: for sale, sold, pending, rentals and open houses, with listing-agent phone/email. Exports CSV/Excel/Pandas/Pydantic, filters by beds, baths, price, sqft, lot size and year built, and queries by hours or date ranges. Ships an MCP server so your AI agent can read property data directly. **The closest open equivalent to what Tranchi AI does behind a paywall.** (MIT, Python) |
+| [❤️ Fredy](https://github.com/orangecoding/fredy) | ⭐1.7k — Self-hosted **apartment/house hunter that never sleeps**: it re-searches Immobilienscout, ImmoWelt, ImmoScout24, eBay Kleinanzeigen and other German portals on a schedule and pushes new matches to Telegram, Slack, email or a web app. Docker one-liner, `v31.6.0` released 2 Dec 2026. German-market portals, so only useful if you ever look in DE. (Apache-2.0, JavaScript) |
+| [🏢 MicroRealEstate](https://github.com/microrealestate/microrealestate) | ⭐1.2k — **Self-hosted landlord platform**: leases, rents, receipts, tenants, properties and accounting reports. A free alternative to Buildium/RentRedi for someone with a handful of units. (NOASSERTION licence — read it, TypeScript) |
+| [☀️ Building Sunlight Simulator](https://github.com/SeanWong17/building-sunlight-simulator) | ⭐495 — **Frontend-only** tool that takes a site plan and renders 3D shadow/sunlight visualisation per unit and per hour. Useful for judging a listing's real light before you visit, or flagging a unit that is dark all winter. Runs entirely in the browser, nothing uploaded. (MIT, JavaScript) |
+| [🏠 Property Web Builder](https://github.com/etewiah/property_web_builder) | ⭐653 — Create a **full real-estate website on Rails in minutes**: listings, maps, agent pages, multi-language and multi-currency. For agents building their own portal instead of renting one. (MIT, Ruby) |
+| [🎫 Open Condo](https://github.com/open-condo-software/condo) | ⭐439 — **Open-source property-management SaaS** for HOAs and condo associations: tickets, resident contacts, meters, billing and news. The building-management side rather than the sales side. (MIT, JavaScript) |
+| [🗝️ movinin](https://github.com/aelassas/movinin) | ⭐233 — **Rental property management platform with a mobile app** — bookings, availability calendars and agency workflow for short-let operators. (MIT, TypeScript) |
+| [📋 Online Rental Property Manager](https://github.com/bigprof-software/online-rental-property-manager) | ⭐178 — PHP/MySQL app for rental properties, units, applications, leases and tenants. Smaller and simpler than MicroRealEstate; drops onto any cheap LAMP host. (MIT, PHP) |
+| [🏨 QloApps](https://github.com/Qloapps/QloApps) | ⭐14.6k — Free open-source **hotel and hospitality booking engine** (fork lineage from PrestaShop): property pages, room inventory, reservations and payments. Only relevant if you ever run short-term-rental inventory as a business. (OSL-3.0, PHP) |
+| [🗺️ streamlit-geospatial](https://github.com/opengeos/streamlit-geospatial) | ⭐1.0k — Multi-page Streamlit app for **geospatial analysis** — split map views, Earth Engine, vector/raster layers, heatmaps. Useful for plotting comps, school catchments or flood zones around an address. (MIT, Python) |
+| [📐 Skills for Architects](https://github.com/AlpacaLabsLLC/skills-for-architects) | ⭐464 — **68 verified Claude Code / Codex skills** (counted: 68 `SKILL.md`) for architecture, real estate and workplace strategy — space planning, code checks, site analysis, briefs. Install as a plugin and call `/skill-name`. (MIT, Python) |
+| [💰 cash-buyer-scraper](https://github.com/marcmunoz-uno/cash-buyer-scraper) | ⭐3 — Local-first **cash-buyer discovery mesh for wholesalers**, built explicitly *for* [Tranchi](https://tranchi.ai): pulls all-cash settlements from county public records, dedupes buyer entities across properties and pushes qualified buyers into the Tranchi pipeline. Python query layer over generated CLIs. ★3 and one author — treat as a working prototype, not a product, but it is the only open implementation of the "find me every cash buyer in this county" workflow the reel demos. (NOASSERTION licence) |
 
 ## 🔧 Infrastructure & DevOps
 
