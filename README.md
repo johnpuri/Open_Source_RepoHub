@@ -317,7 +317,7 @@
 | [jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | ⭐23.8k — LIST OF ALL MY JAILBREAKS |
 | [mandy](https://github.com/ProjectLeonida/mandy) | ⭐4.0k — A continuation of Leonida, the Xbox > PC port interface for GTA VI (GPL-3.0) |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐81.5k — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r |
-||| [window-sweaters](https://github.com/saragordic/window-sweaters) | ⭐1.6k — A macOS menu-bar app that dresses your windows in knitted borders. (GPL-3.0) |
+|[window-sweaters](https://github.com/saragordic/window-sweaters) | ⭐1.6k — A macOS menu-bar app that dresses your windows in knitted borders. (GPL-3.0) |
 
 
 ## 💻 Coding & AI Development
@@ -548,7 +548,7 @@
 | [WacOS](https://github.com/renzyxx/WacOS) | ⭐2.0k — A macOS-style desktop shell for Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++. |
 | [awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | ⭐1.7k — Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, (MIT) |
 |[GymMane](https://github.com/InlitX/GymMane) | ⭐2.1k — Offline gym log for Android. No account, no ads, no internet. (GPL-3.0) |
-||| [Windows-Use](https://github.com/Jeomon/Windows-Use) | ⭐709 — An AI Agent that interacts with Windows OS at GUI level. (MIT) |
+|[Windows-Use](https://github.com/Jeomon/Windows-Use) | ⭐709 — An AI Agent that interacts with Windows OS at GUI level. (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -681,7 +681,7 @@
 | [atticus-windows](https://github.com/FindlayHi/atticus-windows) | ⭐36 — Community Windows port of Atticus. Same hold-to-talk voice control (apps, windows, screen reading) on a ChatGPT/Claude plan, no API key. Early: last pushed 2026-10-14, 0 releases. (MIT) |
 | [clipy](https://github.com/clipy-recorder/clipy) | ⭐1.8k — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. (Apache-2.0) |
 | [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | ⭐3.8k — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (MIT) |
-||| [typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | ⭐1.3k — Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS. (MIT) |
+|[typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | ⭐1.3k — Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS. (MIT) |
 
 
 ## 🌐 Public APIs & Resources
@@ -951,7 +951,7 @@
 | [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | ⭐48.9k — A community-supported supercharged document management system: scan, index and archive all your documents (GPL-3.0) |
 |[coco](https://github.com/coco-research/coco) | ⭐357 — Coco Super Intelligence: agent skills, slash commands and subagents for Claude Code, Cursor and Codex. One command installs them into the tool you already use. (Apache-2.0) |
 |[open-vetta](https://github.com/openvetta/open-vetta) | ⭐585 — Open-source, local-first AI agent for real work. (Apache-2.0) |
-||| [SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | ⭐5.0k — Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. (MIT) |
+|[SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | ⭐5.0k — Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. (MIT) |
 
 
 <div align="center">
