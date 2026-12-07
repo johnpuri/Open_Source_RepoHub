@@ -555,6 +555,7 @@
 | [awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | ⭐1.7k — Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, (MIT) |
 |[GymMane](https://github.com/InlitX/GymMane) | ⭐2.1k — Offline gym log for Android. No account, no ads, no internet. (GPL-3.0) |
 |[Windows-Use](https://github.com/Jeomon/Windows-Use) | ⭐709 — An AI Agent that interacts with Windows OS at GUI level. (MIT) |
+||| [mcncarl](https://github.com/mcncarl/mcncarl) | ⭐4 — AI product builder, open-source maintainer, and AI content creator. |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -635,6 +636,7 @@
 | [open-3d-skills](https://github.com/Moh4696/open-3d-skills) | ⭐557 — Eight agent skills for 3D and animated websites: three.js scenes from code, scroll films, transparent video, cursor rigs, exploded views, AI motion assets, browser checks and 60 fps recording. Claude  (MIT) |
 | [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ⭐2.9k — A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. (MIT) |
 |[AgentVerse-OS](https://github.com/agentverse-os/AgentVerse-OS) | ⭐1.2k — Personal cloud OS for a developer and their AI agents on a single server. One-command install on Ubuntu, then everything in the browser: a windowed desktop, isolated workspaces with VS Code, Claude Co (Apache-2.0) |
+||| [openmed](https://github.com/maziyarpanahi/openmed) | ⭐5.9k — Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Ap (Apache-2.0) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -993,6 +995,7 @@
 |[coco](https://github.com/coco-research/coco) | ⭐357 — Coco Super Intelligence: agent skills, slash commands and subagents for Claude Code, Cursor and Codex. One command installs them into the tool you already use. (Apache-2.0) |
 |[open-vetta](https://github.com/openvetta/open-vetta) | ⭐585 — Open-source, local-first AI agent for real work. (Apache-2.0) |
 |[SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | ⭐5.0k — Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. (MIT) |
+||| [NanoJev](https://github.com/TianyuCodings/NanoJev) | ⭐2.6k — A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline. (MIT) |
 
 
 <div align="center">
