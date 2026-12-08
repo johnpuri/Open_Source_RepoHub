@@ -53,6 +53,10 @@
 | [🧬 Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | ⭐48k — 177 ready-to-use validated skills plus 100+ scientific databases for biology, chemistry, medicine, and drug discovery; works with Cursor, Claude Code, Codex, Pi, Antigravity and the open Agent Skills standard |
 | [🤖 anthropic-cybersecurity-skills](https://github.com/mukul975/anthropic-cybersecurity-skills) | ⭐35.3k — 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, ... (from post DdoRKQUAdeM) |
 | [💼 knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | ⭐33.2k — Open-source plugins for knowledge workers to use in Claude Cowork (GitHub trending monthly #9, Oct 2026) |
+| [🌑 Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) | ⭐57.4k — Claude works inside your Obsidian vault (from shwetacreates carousel Dghtn49ibkp) |
+| [📈 Claude SEO](https://github.com/AgriciDaniel/claude-seo) | ⭐35.2k — 28 sub-skills for full SEO audits (from shwetacreates carousel Dghtn49ibkp) |
+| [📢 Claude Ads](https://github.com/AgriciDaniel/claude-ads) | ⭐11.6k — Paid-media skills across 12 ad platforms (from shwetacreates carousel Dghtn49ibkp) |
+| [🎯 GEO SEO](https://github.com/zubair-trabzada/geo-seo-claude) | ⭐12.2k — Get your site cited in AI answers (from shwetacreates carousel Dghtn49ibkp) |
 | [skills](https://github.com/emilkowalski/skills) | ⭐32.2k — Skills for Designers and Engineers. |
 | [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | ⭐31.9k — A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cur... |
 | [reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | ⭐29.2k — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain boots... |
@@ -172,6 +176,12 @@
 | [🔭 AgentScope](https://github.com/agentscope-ai/agentscope) | Production-ready multi-agent framework with memory and tool support |
 | [🦉 OWL](https://github.com/camel-ai/owl) | Optimized Workforce Learning — multi-agent collaboration by CAMEL-AI |
 | [🤖 Agency-agents](https://github.com/msitarzewski/agency-agents) | ⭐158.2k — Framework for building agency-based AI agent systems with 280+ specialist AI agent personas across 22 departments (engineering, design, marketing, sales, finance, security…) (from reels DdKN83sCY7G, DeMGDaxEj3t) |
+| [🤖 wshobson Agents](https://github.com/wshobson/agents) | ⭐43.4k — Agents, skills and commands in one plugin pack (from shwetacreates carousel Dghtn49ibkp) |
+| [📋 Claude Code Templates](https://github.com/davila7/claude-code-templates) | ⭐34.9k — Registry of agents, hooks and skills for Claude Code (from shwetacreates carousel Dghtn49ibkp) |
+| [🌀 Awesome Claude Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | ⭐27k — 100+ specialised Claude Code subagents (from shwetacreates carousel Dghtn49ibkp) |
+| [⚡ SuperClaude](https://github.com/SuperClaude-Org/SuperClaude_Framework) | ⭐24k — Specialist agent framework layer for Claude Code (from shwetacreates carousel Dghtn49ibkp) |
+| [✅ Claude Task Master](https://github.com/eyaltoledano/claude-task-master) | ⭐28.6k — Breaks big projects into small agent tasks (from shwetacreates carousel Dghtn49ibkp) |
+| [🔀 Claude Code Router](https://github.com/musistudio/claude-code-router) | ⭐38.5k — Routes each task to the right model (from shwetacreates carousel Dghtn49ibkp) |
 | [🖥️ OpenHarness](https://github.com/autonomous-ai/openharness) | ⭐1.2k — One native (non-Electron, Dart) command-center window for all your coding agents on all your machines: Claude Code, Codex, Cursor, OpenCode, Devin, Amp, Copilot + 7 more, side by side; link machines with a password (no SSH keys/Tailscale/port forwarding), end-to-end encrypted relay, keyboard-first, agents keep running when the app closes; MIT (from reel DePGHMiki4X) |
 | [🚀 ruflo](https://github.com/ruvnet/ruflo) | AI-powered workflow automation framework |
 | [🌊 Claude Code Flow](https://github.com/INTGworld/claude-code-flow) | Orchestration platform for Claude Code to coordinate multiple AI agents |
@@ -362,6 +372,9 @@
 | [📐 BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | ⭐**56.3k** — **Breakthrough Method for Agile AI-Driven Development**: splits a big build into small planned steps with role-based agents and workflows. Heaviest-weight method in the set. ⚠️ NOASSERTION licence. (post Dgc5d_AEzFz) |
 | [🗂️ GSD (get-shit-done)](https://github.com/glittercowboy/get-shit-done) | ⭐**64.1k** — Lightweight **meta-prompting + context-engineering + spec-driven** framework that turns a rough idea into a clear ordered plan before any code. ⚠️ The post claims **12k** stars; actual is **64.1k** — a 5× undercount, the worst inaccuracy in that carousel. MIT. (post Dgc5d_AEzFz) |
 | [🐙 GitHub MCP Server](https://github.com/github/github-mcp-server) | Official MCP bridge for interacting with GitHub repositories and APIs |
+| [🧭 Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ⭐62.2k — Official Chrome DevTools MCP: Claude drives and debugs a real Chrome (from shwetacreates carousel Dghtn49ibkp) |
+| [🔥 Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | ⭐8k — Search and scrape any site into clean agent-ready text (from shwetacreates carousel Dghtn49ibkp) |
+| [🔍 Exa MCP](https://github.com/exa-labs/exa-mcp-server) | ⭐5.3k — Exa web-search MCP server for agents (from shwetacreates carousel Dghtn49ibkp) |
 | [🔌 mcptoon](https://github.com/activeing123/mcptoon) | ⭐355 — One zero-dependency 342KB CLI for every MCP server and agent skill: token-optimized for coding agents (from gittrend.io reel Demkg_Xgmmz) |
 | [📓 Notion MCP Server](https://github.com/makenotion/notion-mcp-server) | ⭐4.6k — Official MCP server for reading, writing, and searching Notion workspaces, pages, and databases |
 | [🍞 Bun](https://github.com/oven-sh/bun) | Fast all-in-one JavaScript/TypeScript runtime, package manager, and bundler |
@@ -483,6 +496,9 @@
 | [💙 Flutter](https://github.com/flutter/flutter) | ⭐180.4k — Build beautiful native-compiled apps for mobile, web, desktop from one codebase (GitHub #47 all-time, Oct 2026) |
 | [🅱️ Bootstrap](https://github.com/twbs/bootstrap) | ⭐175k — The classic HTML/CSS/JS framework for responsive sites (GitHub #50 all-time, Oct 2026) |
 | [🎬 Remotion](https://github.com/remotion-dev/remotion) | Make videos programmatically with React — perfect for AI-generated video content |
+| [🎞️ Remotion Skills](https://github.com/remotion-dev/skills) | ⭐9k — Video-building agent skills from the Remotion team (from shwetacreates carousel Dghtn49ibkp) |
+| [🎭 Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | ⭐27.1k — 98 film styles, all made in code (from shwetacreates carousel Dghtn49ibkp) |
+| [🖥️ OpenScreen](https://github.com/siddharthvaddem/openscreen) | ⭐40k — Free open-source Screen Studio alternative: smooth zooms, captions, no watermark (from wiseversity post DgHctbQCIIJ) |
 | [🎨 Astryx](https://github.com/meta/astryx) | ⭐34.4k — Meta's open-source, agent-ready design system — 150+ customizable components (MIT) (from carousel Df934_WH2mt) |
 | [🏗️ system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. |
 | [📚 free-programming-books](https://github.com/EbookFoundation/free-programming-books) | ⭐400.2k — Freely available programming books (GitHub #5 all-time, Oct 2026) |
@@ -664,6 +680,8 @@
 | [🦀 rtk](https://github.com/rtk-ai/rtk) | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies |
 | [🔧 pxpipe](https://github.com/teamchong/pxpipe) | cut Fable 5 token usage by rendering text context as images |
 | [🆓 dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | ⭐88.1k — DSH plugin that unlocks free DeepSeek V4.1 Flash and other models with no login, signup or API key (from sansser.ai reel DgNJdLjB5Mq) |
+| [📟 ccusage](https://github.com/ccusage/ccusage) | ⭐19.8k — See exactly what your tokens cost (from shwetacreates carousel Dghtn49ibkp) |
+| [📶 ccstatusline](https://github.com/sirmalloc/ccstatusline) | ⭐13.8k — Smart status line for your terminal (from shwetacreates carousel Dghtn49ibkp) |
 
 
 ## 🦜 Personal AI Assistants
@@ -952,6 +970,7 @@
 | [MailAccess](https://github.com/KatrielMoses/MailAccess) | ⭐677 — Free email OSINT tool, 2500+ platforms, identity clustering, breach detection. No API keys required. pip install mailaccess |
 | [awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) | ⭐2.2k — OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more. |
 | [🕵️ flowsint](https://github.com/reconurge/flowsint) | ⭐8.8k — Modern visual graph-based OSINT investigation, reconnaissance, and intelligence analysis platform |
+| [🧪 Trail of Bits Skills](https://github.com/trailofbits/skills) | ⭐8.7k — Security-auditing agent skills from Trail of Bits (from shwetacreates carousel Dghtn49ibkp) |
 
 ## 🧠 ML Models & Training
 
