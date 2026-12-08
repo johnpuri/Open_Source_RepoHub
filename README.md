@@ -212,6 +212,7 @@
 | [💰 Financial Services](https://github.com/anthropics/financial-services) | Modular skills and prompts for AI-driven financial analysis and services |
 | [👐 OpenHands](https://github.com/OpenHands/OpenHands) | Open-source platform for AI software engineering agents (formerly OpenDevin) |
 | [🤝 OpenManus](https://github.com/FoundationAgents/OpenManus) | ⭐58.3k — Open-source implementation of Manus AI agent: general-purpose autonomous agent that plans, browses, and codes |
+| [🌟 MetaGPT](https://github.com/FoundationAgents/MetaGPT) | ⭐71.6k — Multi-agent framework: first AI software company, towards natural-language programming (from bitbyybit post DgpwAb8H3cB) |
 | [🤖 Manus](https://manus.im/) | Autonomous general-purpose AI agent platform that executes complex tasks across web, code, and APIs |
 | [🌐 Open WebUI](https://github.com/open-webui/open-webui) | Feature-rich WebUI for LLMs with full offline support |
 | [🪄 oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Multi-agent framework for building complex autonomous applications |
