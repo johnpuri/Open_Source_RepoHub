@@ -323,6 +323,7 @@
 | [mandy](https://github.com/ProjectLeonida/mandy) | ⭐4.0k — A continuation of Leonida, the Xbox > PC port interface for GTA VI (GPL-3.0) |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐81.5k — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r |
 |[window-sweaters](https://github.com/saragordic/window-sweaters) | ⭐1.6k — A macOS menu-bar app that dresses your windows in knitted borders. (GPL-3.0) |
+||| [Handy](https://github.com/cjpais/Handy) | ⭐41.8k — A free, open source, and extensible speech-to-text application that works completely offline. (MIT) |
 
 
 ## 💻 Coding & AI Development
@@ -590,6 +591,7 @@
 | [🧩 OpenProspector](https://github.com/clawnify/OpenProspector) | ⭐26 — Open-source Clay alternative: find & enrich B2B leads on your own provider keys, at cost with no per-lead markup — provider fallback chain, email validation, caching (TypeScript; from post DfSbambiIOH) |
 | [📧 Reacher](https://github.com/reacherhq/check-if-email-exists) | ⭐10.4k — Verify email existence without sending mail — MX/SMTP reachability, catch-all, disposable, syntax checks; Rust + HTTP backend (via IG reel Ddrmm4pRt7c) |
 | [🛡️ curl-impersonate](https://github.com/lwthiker/curl-impersonate) | Mimic real browser TLS fingerprints to improve compatibility with anti-bot websites |
+||| [ai-job-scraper](https://github.com/Kurt-Chan/ai-job-scraper) | ⭐184 —  (MIT) |
 
 
 ## 🕹️ Browser Automation
@@ -1000,6 +1002,8 @@
 |[open-vetta](https://github.com/openvetta/open-vetta) | ⭐585 — Open-source, local-first AI agent for real work. (Apache-2.0) |
 |[SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | ⭐5.0k — Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. (MIT) |
 |[NanoJev](https://github.com/TianyuCodings/NanoJev) | ⭐2.6k — A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline. (MIT) |
+||| [awesome-free-models](https://github.com/12britz/awesome-free-models) | ⭐2.8k — A curated list of free AI models, APIs, and tools you can use without paying a cent. |
+||| [memory-os](https://github.com/ClaudioDrews/memory-os) | ⭐1.4k — A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection. Runs locally, any LLM provider. (MIT) |
 
 
 <div align="center">
