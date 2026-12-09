@@ -588,6 +588,7 @@
 |[GymMane](https://github.com/InlitX/GymMane) | ⭐2.1k — Offline gym log for Android. No account, no ads, no internet. (GPL-3.0) |
 |[Windows-Use](https://github.com/Jeomon/Windows-Use) | ⭐709 — An AI Agent that interacts with Windows OS at GUI level. (MIT) |
 |[mcncarl](https://github.com/mcncarl/mcncarl) | ⭐4 — AI product builder, open-source maintainer, and AI content creator. |
+||| [superfile](https://github.com/yorukot/superfile) | ⭐24.2k — Pretty fancy and modern terminal file manager (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -1040,6 +1041,8 @@
 |[NanoJev](https://github.com/TianyuCodings/NanoJev) | ⭐2.6k — A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline. (MIT) |
 ||| [awesome-free-models](https://github.com/12britz/awesome-free-models) | ⭐2.8k — A curated list of free AI models, APIs, and tools you can use without paying a cent. |
 ||| [memory-os](https://github.com/ClaudioDrews/memory-os) | ⭐1.4k — A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection. Runs locally, any LLM provider. (MIT) |
+||| [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | ⭐2.4k — Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT. (MIT) |
+||| [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | ⭐38.6k — Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. (Apache-2.0) |
 
 
 <div align="center">
