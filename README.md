@@ -345,6 +345,7 @@
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐81.5k — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r |
 |[window-sweaters](https://github.com/saragordic/window-sweaters) | ⭐1.6k — A macOS menu-bar app that dresses your windows in knitted borders. (GPL-3.0) |
 ||| [Handy](https://github.com/cjpais/Handy) | ⭐41.8k — A free, open source, and extensible speech-to-text application that works completely offline. (MIT) |
+||| [FBR-RAM-Downloader](https://github.com/FBR-ROM/FBR-RAM-Downloader) | ⭐203 —  |
 
 
 ## 💻 Coding & AI Development
@@ -735,6 +736,8 @@
 | [clipy](https://github.com/clipy-recorder/clipy) | ⭐1.8k — The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. (Apache-2.0) |
 | [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | ⭐3.8k — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (MIT) |
 |[typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | ⭐1.3k — Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS. (MIT) |
+||| [Corral](https://github.com/MilczekT1/Corral) | ⭐6 — ArchUnit rules that fail in the test loop your coding agent already runs, and tell it how to fix them (MIT) |
+||| [fastsh](https://github.com/QwinkleTee/fastsh) | ⭐1.8k — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe (MIT) |
 
 
 ## 🌐 Public APIs & Resources
@@ -1049,6 +1052,7 @@
 ||| [memory-os](https://github.com/ClaudioDrews/memory-os) | ⭐1.4k — A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection. Runs locally, any LLM provider. (MIT) |
 ||| [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | ⭐2.4k — Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT. (MIT) |
 ||| [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | ⭐38.6k — Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. (Apache-2.0) |
+||| [muse4ai](https://github.com/andrew-babo/muse4ai) | ⭐2.5k — Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Loca (MIT) |
 
 
 <div align="center">
