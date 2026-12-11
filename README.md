@@ -349,6 +349,7 @@
 |[window-sweaters](https://github.com/saragordic/window-sweaters) | ⭐1.6k — A macOS menu-bar app that dresses your windows in knitted borders. (GPL-3.0) |
 | [Handy](https://github.com/cjpais/Handy) | ⭐41.8k — A free, open source, and extensible speech-to-text application that works completely offline. (MIT) |
 | [FBR-RAM-Downloader](https://github.com/FBR-ROM/FBR-RAM-Downloader) | ⭐203 —  |
+||| [motionscript](https://github.com/egoist/motionscript) | ⭐206 — MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin |
 
 
 ## 💻 Coding & AI Development
@@ -598,6 +599,7 @@
 |[Windows-Use](https://github.com/Jeomon/Windows-Use) | ⭐709 — An AI Agent that interacts with Windows OS at GUI level. (MIT) |
 |[mcncarl](https://github.com/mcncarl/mcncarl) | ⭐4 — AI product builder, open-source maintainer, and AI content creator. |
 | [superfile](https://github.com/yorukot/superfile) | ⭐24.2k — Pretty fancy and modern terminal file manager (MIT) |
+||| [zword](https://github.com/sai2fast/zword) | ⭐2.4k — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (Apache-2.0) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -681,6 +683,7 @@
 | [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ⭐2.9k — A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust. (MIT) |
 |[AgentVerse-OS](https://github.com/agentverse-os/AgentVerse-OS) | ⭐1.2k — Personal cloud OS for a developer and their AI agents on a single server. One-command install on Ubuntu, then everything in the browser: a windowed desktop, isolated workspaces with VS Code, Claude Co (Apache-2.0) |
 |[openmed](https://github.com/maziyarpanahi/openmed) | ⭐5.9k — Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Ap (Apache-2.0) |
+||| [Game-Anything](https://github.com/HKUDS/Game-Anything) | ⭐6.1k — Game-Anything: Play Games. Learn Anything (MIT) |
 
 ## 📊 Token Usage & Cost Management
 
@@ -1059,6 +1062,7 @@
 | [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | ⭐2.4k — Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT. (MIT) |
 | [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | ⭐38.6k — Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. (Apache-2.0) |
 | [muse4ai](https://github.com/andrew-babo/muse4ai) | ⭐2.5k — Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Loca (MIT) |
+||| [moss](https://github.com/usemoss/moss) | ⭐4.3k — Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API. (BSD-2-Clause) |
 
 
 <div align="center">
