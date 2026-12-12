@@ -350,6 +350,8 @@
 | [Handy](https://github.com/cjpais/Handy) | ⭐41.8k — A free, open source, and extensible speech-to-text application that works completely offline. (MIT) |
 | [FBR-RAM-Downloader](https://github.com/FBR-ROM/FBR-RAM-Downloader) | ⭐203 —  |
 | [motionscript](https://github.com/egoist/motionscript) | ⭐206 — MotionScript (mos) — Zero-dependency CLI for rendering programmatic videos from JS/TS/JSX/TSX using moejs and MyGo's GPU render plugin |
+||| [iDroid](https://github.com/tiann/iDroid) | ⭐9.3k — Open an app. You're in iOS. (GPL-3.0) |
+||| [mimvox](https://github.com/tarpetos/mimvox) | ⭐2.1k — Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version. |
 
 
 ## 💻 Coding & AI Development
@@ -1065,6 +1067,7 @@
 | [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | ⭐38.6k — Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. (Apache-2.0) |
 | [muse4ai](https://github.com/andrew-babo/muse4ai) | ⭐2.5k — Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Loca (MIT) |
 | [moss](https://github.com/usemoss/moss) | ⭐4.3k — Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API. (BSD-2-Clause) |
+||| [sculta](https://github.com/wrong-nebula/sculta) | ⭐18.9k — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (GPL-3.0) |
 
 
 <div align="center">
