@@ -627,6 +627,7 @@
 ||| [rscode](https://github.com/rokartur/rscode) | ⭐10.1k — Visual Studio Code, rebuilt in Rust (Apache-2.0) |
 ||| [PastePlus](https://github.com/k7airos/PastePlus) | ⭐181 — Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT) (GPL-3.0) |
 ||| [midulive](https://github.com/midudev/midulive) | ⭐883 — Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust. (GPL-3.0) |
+||| [wrappli](https://github.com/arikw/wrappli) | ⭐390 — Turn websites into standalone Android apps, each with its own storage, sign-ins and network route. Built right on the phone. (GPL-3.0) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -954,6 +955,7 @@
 ||| [tailremote](https://github.com/LewisOrton/tailremote) | ⭐8.4k — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN. (AGPL-3.0) |
 ||| [superbot](https://github.com/davidondrej/superbot) | ⭐588 — Open-source, self-hosted Grok Bot alternative (MIT) |
 ||| [open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | ⭐1.1k — Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades. (AGPL-3.0) |
+||| [freshbos](https://github.com/wesbos/freshbos) | ⭐325 — Self-hosted invoicing and accounting software for Freshbooks refugees (MIT) |
 
 ## 🏡 Real Estate & Property Tech
 
