@@ -629,6 +629,7 @@
 ||| [PastePlus](https://github.com/k7airos/PastePlus) | ⭐181 — Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen, collage & local Todo/QR workbench for macOS (Swift 6) and Windows (C# / WinUI 3 AOT) (GPL-3.0) |
 ||| [midulive](https://github.com/midudev/midulive) | ⭐883 — Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust. (GPL-3.0) |
 ||| [wrappli](https://github.com/arikw/wrappli) | ⭐390 — Turn websites into standalone Android apps, each with its own storage, sign-ins and network route. Built right on the phone. (GPL-3.0) |
+||| [ClickStack](https://github.com/ClickHouse/ClickStack) | ⭐10.2k — Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry. (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -775,6 +776,8 @@
 |[typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | ⭐1.3k — Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS. (MIT) |
 | [Corral](https://github.com/MilczekT1/Corral) | ⭐6 — ArchUnit rules that fail in the test loop your coding agent already runs, and tell it how to fix them (MIT) |
 | [fastsh](https://github.com/QwinkleTee/fastsh) | ⭐1.8k — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe (MIT) |
+||| [omega](https://github.com/future-agi/omega) | ⭐2.1k — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) (Apache-2.0) |
+||| [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | ⭐1.6k — AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponso (MIT) |
 
 
 ## 🌐 Public APIs & Resources
@@ -1139,6 +1142,7 @@
 | [🎥 Wan 2.2](https://github.com/Wan-Video/Wan2.2) | ⭐**19.9k** — **Alibaba's open-source video model that runs on your own GPU** — the reel's "China just wiped out Higgsfield" claim. **MoE architecture** (separate expert models per denoising timestep: more capacity, same compute cost), cinematic-grade aesthetic labels (lighting, composition, contrast, colour tone), **+65.6% images and +83.2% videos** over Wan 2.1 in training. The headline config is **TI2V-5B: 720p at 24 fps, text-to-video AND image-to-video, runs on a consumer GPU (README says a 4090)** — and it's 16×16×4 VAE-compressed. Sibling models: **Wan2.2-Animate-14B** (character animation/replacement), **Wan2.2-S2V-14B** (audio-driven speech-to-video, with CosyVoice TTS), T2V-A14B, I2V-A14B. Apache-2.0, Python. Integrated into **ComfyUI and Diffusers**; community accelerators include LightX2V, FastVideo, Cache-dit, Kijai's WanVideoWrapper and DiffSynth-Studio (FP8, layer-by-layer offload). ⚠️ **The reel's "free on your computer" needs a serious GPU** — the 5B/720p model is the one that fits consumer cards; the 14B models do not fit your Quadro T1000 4 GB. Also on Hugging Face as `Wan-AI/Wan2.2-TI2V-5B` (diffusers + safetensors). Predecessor **Wan2.1** (⭐17.6k, Apache-2.0) is still referenced by downstream work like Helios — last pushed 2026-03-05, effectively superseded. Last push of 2.2: 2026-09-21 — settled, not stale. (reelsuniai Dg4-kguSmi9) |
 ||| [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐2.6k — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. (Apache-2.0) |
 ||| [awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | ⭐3.1k — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. |
+||| [popost](https://github.com/PopostAI/popost) | ⭐5.6k — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including |
 
 
 <div align="center">
