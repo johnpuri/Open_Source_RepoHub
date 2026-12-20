@@ -717,6 +717,8 @@
 | [meshmuse](https://github.com/liebridunin1973/meshmuse) | ⭐1.5k — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (MIT) |
 ||| [StashDock](https://github.com/StashDock/StashDock) | ⭐1.1k — A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension. (AGPL-3.0) |
 
+| [🎮 Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | ⭐**2.2k** — Browser extension that quietly claims every free game for you and adds it to your accounts: **Epic Games** (weekly games, 100%-off sales, free mobile games), **Steam** (free-to-keep, with a minimum review-score filter), **GOG** giveaways, **IndieGala** (incl. the Wheel of Fortune, keys auto-activated) and **Prime Gaming** (claims offers + redeems codes on Amazon/Epic/GOG/Microsoft). Runs on your existing login sessions — no passwords stored; schedules itself on browser start or every 1/6/12 h or daily; lists current + upcoming free games per store, with a **list-only mode** if you just want to pick. Keeps unredeemed codes in the popup to copy. Chrome + Firefox (incl. Firefox for Android; no iOS). 17 languages, 40 open issues. GPL-3.0, TypeScript. (from nexttab reel DgzrgFHvVrK) |
+
 ## 📊 Token Usage & Cost Management
 
 > Observability tools for tracking token consumption, costs, and limits.
