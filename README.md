@@ -370,6 +370,7 @@
 | [⚡ DeskDive](https://github.com/lymvista/DeskDive) | ⭐**2.5k** — **A single ~17 MB native Rust binary** — no Electron, no Chromium — doing the same job: **under 6 ms** 1080p screen capture (5.74 ms p50), 10–15 ms real-desktop clicks, ~20 actions/sec control loops. Bring any model (DeepSeek, Gemini Live, Ollama, any OpenAI-compatible API) or attach `deskdive mcp` straight to Claude Code, Codex, Cursor or OpenCode. Offline via Ollama + local Whisper; step in with your own mouse to pause, lock destructive clicks behind a local Confirm button. Apache-2.0, Rust. Install: `curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh` or `npx skills add lymvista/DeskDive`. (from chase.h.ai carousel DhDw3l4kYNi) |
 ||| [FAKE](https://github.com/fsprojects/FAKE) | ⭐1.3k — FAKE - F# Make |
 ||| [screenshot-to-code](https://github.com/abi/screenshot-to-code) | ⭐81.9k — Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue) (MIT) |
+||| [hyperbox](https://github.com/daedlock/hyperbox) | ⭐1.5k — Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. (GPL-3.0) |
 
 
 ## 💻 Coding & AI Development
@@ -637,6 +638,7 @@
 ||| [qwen-voice-studio](https://github.com/techfreakworm/qwen-voice-studio) | ⭐0 — Open-source voice studio for Qwen3-TTS-12Hz-1.7B — cloning, 9 preset voices, voice design, LoRA. Runs on Apple-silicon MPS and Hugging Face ZeroGPU. (Apache-2.0) |
 ||| [opentick](https://github.com/RitOnchain/opentick) | ⭐1.3k — Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. (MIT) |
 ||| [cinetic](https://github.com/Leonxlnx/cinetic) | ⭐9.9k — Cinematic launch films and motion design from code, directed by your coding agent. (MIT) |
+||| [MSnip](https://github.com/xy-tuoren/MSnip) | ⭐698 — MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Supports annotations, pinning, auto-scrolling capture, recording, offline OCR, scr |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -1153,6 +1155,9 @@
 ||| [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐2.6k — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. (Apache-2.0) |
 ||| [awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | ⭐3.1k — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month. |
 ||| [popost](https://github.com/PopostAI/popost) | ⭐5.6k — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including |
+||| [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | ⭐3.3k — Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta (Apache-2.0) |
+||| [open-skydive](https://github.com/Anil-matcha/open-skydive) | ⭐4.7k — Open-source voice-and-screen agent. Say it, your Mac does it. (MIT) |
+||| [humanize-text](https://github.com/lynote-ai/humanize-text) | ⭐3.4k — Open-source AI humanizer: rewrite AI-generated text into natural, human-sounding prose. LLM rewriting + multi-engine translation, with step-by-step traces. Python CLI, n8n & Docker. (MIT) |
 
 
 <div align="center">
