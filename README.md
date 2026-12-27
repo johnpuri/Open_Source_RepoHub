@@ -146,7 +146,7 @@
 | [ai-memory](https://github.com/akitaonrails/ai-memory) | ⭐4.6k — Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors |
 | [oh-my-pi](https://github.com/can1357/oh-my-pi) | ⭐27.2k — ⌥ Coding agent with the IDE wired in |
 | [skillsbench](https://github.com/benchflow-ai/skillsbench) | ⭐1.7k — SkillsBench evaluates how well skills work and how effective agents are at using them. |
-| [⚙️ ECC](https://github.com/affaan-m/ECC) | ⭐**318.3k** — Agent harness **performance optimization system**: skills, instincts, memory, security and research-first development in one bundle. (MIT) (post Dgc5d_AEzFz) |
+| [⚙️ ECC](https://github.com/affaan-m/ECC) | ⭐**329.9k** — Agent harness **performance optimization system**: skills, instincts, memory, security and research-first development in one bundle. (MIT) (post Dgc5d_AEzFz; FB reel 3069724460037507 re-verified 2026-12-27, stars refreshed from 318.3k) |
 | [codex-chatgpt-web](https://github.com/miuuyy/codex-chatgpt-web) | ⭐1.5k — Use ChatGPT Web (including Pro) as a native model in the Codex app — with context, tools, streaming and images beyond Codex usage limits. |
 | [trueforge](https://github.com/truefoundry/trueforge) | ⭐4.1k — The open-source agent harness - the runtime layer that turns an LLM into a working agent. |
 | [🧰 harness2](https://github.com/google-research/harness2) | ⭐15.2k — Google Research recursive agent-harness system: keeps the model frozen and builds all logic around it (prompts, middleware, plugins); auto-improves via propose/probe/compose, +11.5 pts on WorkBuddy-Bench (Python, Apache-2.0; from @citysignal reel DepnbyJsLYK) |
@@ -399,7 +399,6 @@
 | [📡 Proxima](https://github.com/Zen4-bit/Proxima) | Multi-model MCP server and local AI gateway |
 | [🚦 9router](https://github.com/decolua/9router) | Local AI routing gateway for unified endpoint management |
 | [🔓 free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Collection of alternative tools for open-source Claude workflows |
-| [📦 Everything Claude Code](https://github.com/affaan-m/everything-claude-code) | Comprehensive configuration framework and skill system for AI coding agents |
 | [🎮 universal-modder](https://github.com/rehan-remade/universal-modder) | ⭐8.5k — Point any AI coding agent at PC games you own: skills, tools and knowledge base to build/test mods (Doom-in-Skyrim in ~1hr); MIT, Discord community (from @lumen_arcade carousel DeexTgFif7T) |
 | [📚 gstack](https://github.com/garrytan/gstack) | ⭐**142.8k** — Garry Tan's Claude Code stack: review, QA, a **destructive-command guard** and PRs that carry their own evidence. Runs Claude like a small startup team. (MIT) (post Dgc5d_AEzFz) |
 | [📐 BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | ⭐**56.3k** — **Breakthrough Method for Agile AI-Driven Development**: splits a big build into small planned steps with role-based agents and workflows. Heaviest-weight method in the set. ⚠️ NOASSERTION licence. (post Dgc5d_AEzFz) |
