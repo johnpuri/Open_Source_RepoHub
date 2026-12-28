@@ -985,6 +985,7 @@
 ||| [superbot](https://github.com/davidondrej/superbot) | ⭐588 — Open-source, self-hosted Grok Bot alternative (MIT) |
 ||| [open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | ⭐1.1k — Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades. (AGPL-3.0) |
 ||| [freshbos](https://github.com/wesbos/freshbos) | ⭐325 — Self-hosted invoicing and accounting software for Freshbooks refugees (MIT) |
+| [⛪ myPresenter](https://github.com/blackshrub/myPresenter) | ⭐57 — **Free, open-source church presentation software** (ProPresenter / EasyWorship alternative) built by a church in Jakarta: own GPU-drawn engine (WGPU), lyrics + Bible verses + sermon slides + video across room / stage / stream screens, NDI out for OBS & vMix, 262 animated backgrounds, 22 lyric animations, 101 languages, phone planner (myPlan) and speaker remote for Android/iPhone/browser. **GPL-3.0**, Dart/Flutter, v0.4.32 — ⚠️ **no Linux package** (engine builds on Linux but plays no sound); Windows 10/11 + macOS 13+. Docker run-from-source. (from gittrend.io reel DhY4SWLCOmc) |
 
 ## 🏡 Real Estate & Property Tech
 
