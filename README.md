@@ -652,6 +652,7 @@
 ||| [opentick](https://github.com/RitOnchain/opentick) | ⭐1.3k — Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. (MIT) |
 ||| [cinetic](https://github.com/Leonxlnx/cinetic) | ⭐9.9k — Cinematic launch films and motion design from code, directed by your coding agent. (MIT) |
 ||| [MSnip](https://github.com/xy-tuoren/MSnip) | ⭐698 — MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Supports annotations, pinning, auto-scrolling capture, recording, offline OCR, scr |
+||| [shipright-audit](https://github.com/aiwithaltaz/shipright-audit) | ⭐6 — Audit your AI-built app like a senior product designer. It opens every screen, finds what's broken or hard to use, and gives you the fixes to paste into Claude Code, Cursor or Lovable. (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -738,6 +739,7 @@
 | [Game-Anything](https://github.com/HKUDS/Game-Anything) | ⭐6.1k — Game-Anything: Play Games. Learn Anything (MIT) |
 | [meshmuse](https://github.com/liebridunin1973/meshmuse) | ⭐1.5k — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (MIT) |
 ||| [StashDock](https://github.com/StashDock/StashDock) | ⭐1.1k — A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension. (AGPL-3.0) |
+||| [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ⭐2.0k — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). (MIT) |
 
 | [🎮 Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | ⭐**2.2k** — Browser extension that quietly claims every free game for you and adds it to your accounts: **Epic Games** (weekly games, 100%-off sales, free mobile games), **Steam** (free-to-keep, with a minimum review-score filter), **GOG** giveaways, **IndieGala** (incl. the Wheel of Fortune, keys auto-activated) and **Prime Gaming** (claims offers + redeems codes on Amazon/Epic/GOG/Microsoft). Runs on your existing login sessions — no passwords stored; schedules itself on browser start or every 1/6/12 h or daily; lists current + upcoming free games per store, with a **list-only mode** if you just want to pick. Keeps unredeemed codes in the popup to copy. Chrome + Firefox (incl. Firefox for Android; no iOS). 17 languages, 40 open issues. GPL-3.0, TypeScript. (from nexttab reel DgzrgFHvVrK) |
 
@@ -989,6 +991,7 @@
 ||| [open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | ⭐1.1k — Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades. (AGPL-3.0) |
 ||| [freshbos](https://github.com/wesbos/freshbos) | ⭐325 — Self-hosted invoicing and accounting software for Freshbooks refugees (MIT) |
 | [⛪ myPresenter](https://github.com/blackshrub/myPresenter) | ⭐57 — **Free, open-source church presentation software** (ProPresenter / EasyWorship alternative) built by a church in Jakarta: own GPU-drawn engine (WGPU), lyrics + Bible verses + sermon slides + video across room / stage / stream screens, NDI out for OBS & vMix, 262 animated backgrounds, 22 lyric animations, 101 languages, phone planner (myPlan) and speaker remote for Android/iPhone/browser. **GPL-3.0**, Dart/Flutter, v0.4.32 — ⚠️ **no Linux package** (engine builds on Linux but plays no sound); Windows 10/11 + macOS 13+. Docker run-from-source. (from gittrend.io reel DhY4SWLCOmc) |
+||| [jetgate](https://github.com/blackshrub/jetgate) | ⭐116 — The fastest web server, complete in one program: load balancer, cache, firewall, web server and certificates. First of 15 in throughput, with the firewall off and on. (LGPL-3.0) |
 
 ## 🏡 Real Estate & Property Tech
 
@@ -1072,6 +1075,9 @@
 | [🐸 Pullfrog](https://github.com/pullfrog/pullfrog) | ⭐1.3k — Model-agnostic BYOK GitHub bot that runs in GitHub Actions — PR review/fix automation, no vendor lock-in; MIT (from reel/p Dd7ykrhDr9b) |
 | [HolyArrs](https://github.com/HolyArrs/HolyArrs) | ⭐3.6k — One self-hosted app for your shows, movies and music. (AGPL-3.0) |
 ||| [vertov-screen-recorder](https://github.com/ankurmans/vertov-screen-recorder) | ⭐587 — Open-source screen recorder and video messaging for Show-First Work. (AGPL-3.0) |
+||| [wavepost](https://github.com/blackshrub/wavepost) | ⭐37 — Free, self-hosted WhatsApp API and gateway, the most capable you can run yourself. REST, webhooks, an MCP server for AI agents, n8n, Chatwoot and a dashboard in one program. 10,000 messages, 100 crash (LGPL-3.0) |
+||| [gocker](https://github.com/boracomet/gocker) | ⭐338 — Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD. (Apache-2.0) |
+||| [lusor](https://github.com/lusor-ai/lusor) | ⭐3.0k — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. (MIT) |
 
 ## 🛡️ Security & Pentesting
 
@@ -1175,6 +1181,8 @@
 ||| [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | ⭐3.3k — Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta (Apache-2.0) |
 ||| [open-skydive](https://github.com/Anil-matcha/open-skydive) | ⭐4.7k — Open-source voice-and-screen agent. Say it, your Mac does it. (MIT) |
 ||| [humanize-text](https://github.com/lynote-ai/humanize-text) | ⭐3.4k — Open-source AI humanizer: rewrite AI-generated text into natural, human-sounding prose. LLM rewriting + multi-engine translation, with step-by-step traces. Python CLI, n8n & Docker. (MIT) |
+||| [openui](https://github.com/thesysdev/openui) | ⭐28.3k — The Open Standard for Generative UI (MIT) |
+||| [Decepticon](https://github.com/BitterSecurity/Decepticon) | ⭐29.4k — Autonomous Hacking Agent for Red Team (Apache-2.0) |
 
 
 <div align="center">
