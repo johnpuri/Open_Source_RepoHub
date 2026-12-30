@@ -384,6 +384,7 @@
 ||| [FAKE](https://github.com/fsprojects/FAKE) | ⭐1.3k — FAKE - F# Make |
 ||| [screenshot-to-code](https://github.com/abi/screenshot-to-code) | ⭐81.9k — Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue) (MIT) |
 ||| [hyperbox](https://github.com/daedlock/hyperbox) | ⭐1.5k — Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. (GPL-3.0) |
+||| [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | ⭐8.6k — LunaLingo: Live Translation (小月翻译, formerly Luna Translator / Luna 同传) — Real-time speech-to-speech simultaneous interpreting across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live). (Apache-2.0) |
 
 
 ## 💻 Coding & AI Development
@@ -653,6 +654,7 @@
 ||| [cinetic](https://github.com/Leonxlnx/cinetic) | ⭐9.9k — Cinematic launch films and motion design from code, directed by your coding agent. (MIT) |
 ||| [MSnip](https://github.com/xy-tuoren/MSnip) | ⭐698 — MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Supports annotations, pinning, auto-scrolling capture, recording, offline OCR, scr |
 ||| [shipright-audit](https://github.com/aiwithaltaz/shipright-audit) | ⭐6 — Audit your AI-built app like a senior product designer. It opens every screen, finds what's broken or hard to use, and gives you the fixes to paste into Claude Code, Cursor or Lovable. (MIT) |
+||| [cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) | ⭐555 — Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By Moti (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -740,6 +742,7 @@
 | [meshmuse](https://github.com/liebridunin1973/meshmuse) | ⭐1.5k — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (MIT) |
 ||| [StashDock](https://github.com/StashDock/StashDock) | ⭐1.1k — A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension. (AGPL-3.0) |
 ||| [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ⭐2.0k — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). (MIT) |
+||| [blood-browser](https://github.com/context-dot-dev/blood-browser) | ⭐5.2k — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (MIT) |
 
 | [🎮 Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | ⭐**2.2k** — Browser extension that quietly claims every free game for you and adds it to your accounts: **Epic Games** (weekly games, 100%-off sales, free mobile games), **Steam** (free-to-keep, with a minimum review-score filter), **GOG** giveaways, **IndieGala** (incl. the Wheel of Fortune, keys auto-activated) and **Prime Gaming** (claims offers + redeems codes on Amazon/Epic/GOG/Microsoft). Runs on your existing login sessions — no passwords stored; schedules itself on browser start or every 1/6/12 h or daily; lists current + upcoming free games per store, with a **list-only mode** if you just want to pick. Keeps unredeemed codes in the popup to copy. Chrome + Firefox (incl. Firefox for Android; no iOS). 17 languages, 40 open issues. GPL-3.0, TypeScript. (from nexttab reel DgzrgFHvVrK) |
 
@@ -1186,6 +1189,7 @@
 ||| [humanize-text](https://github.com/lynote-ai/humanize-text) | ⭐3.4k — Open-source AI humanizer: rewrite AI-generated text into natural, human-sounding prose. LLM rewriting + multi-engine translation, with step-by-step traces. Python CLI, n8n & Docker. (MIT) |
 ||| [openui](https://github.com/thesysdev/openui) | ⭐28.3k — The Open Standard for Generative UI (MIT) |
 ||| [Decepticon](https://github.com/BitterSecurity/Decepticon) | ⭐29.4k — Autonomous Hacking Agent for Red Team (Apache-2.0) |
+||| [spool](https://github.com/ashlrai/spool) | ⭐64 — Open-source software factory. Unify Claude Code, Codex, Gemini, Grok, Devin, Copilot, subscriptions and local/cloud compute to ship verified engineering outcomes faster. (MIT) |
 
 
 <div align="center">
