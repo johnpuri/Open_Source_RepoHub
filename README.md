@@ -655,6 +655,7 @@
 ||| [MSnip](https://github.com/xy-tuoren/MSnip) | ⭐698 — MSnip is a ~3 MB native Mac screenshot and translation tool built in Swift, an alternative to CleanShot X and Shottr. Supports annotations, pinning, auto-scrolling capture, recording, offline OCR, scr |
 ||| [shipright-audit](https://github.com/aiwithaltaz/shipright-audit) | ⭐6 — Audit your AI-built app like a senior product designer. It opens every screen, finds what's broken or hard to use, and gives you the fixes to paste into Claude Code, Cursor or Lovable. (MIT) |
 | [🎬 cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) | ⭐572 — **Cinematic Scroll Websites**: make your AI agent build websites that play as you scroll (scrolling is the play button; scroll back and it rewinds). Free skill for Claude Code, Codex, Cursor or any coding agent, with 10 ready-made scroll designs + the full prompt that builds each: Emberburn, Ambrel, Coffee Spiral, Stone Mill Matcha, Knitwear, Stride, Haupoint, Novu, Mossline, Renaissance Film. Install: `npx agent-skills add Motionsites-AI/cinematic-scroll --skill skills/cinematic-scroll-website` (or clone + read SKILL.md; `.skill` zip from Releases for Claude desktop). MIT (Moti). Note: the reel showed a bogus owner (`Microslopdeva/...` → 404); this is the real repo. (IG reel DhkmzAFsX0T) |
+||| [OpenWA-OTP](https://github.com/UmangSattawan/OpenWA-OTP) | ⭐169 — Open-source, self-hosted WhatsApp OTP Gateway API & React 19 dashboard with per-app endpoints, 8-digit pairing auth, and SHA-256 API key protection. (MIT) |
 
 
 ## 🕸️ Web Scraping & Data Extraction
@@ -690,6 +691,7 @@
 | [📧 Reacher](https://github.com/reacherhq/check-if-email-exists) | ⭐10.4k — Verify email existence without sending mail — MX/SMTP reachability, catch-all, disposable, syntax checks; Rust + HTTP backend (via IG reel Ddrmm4pRt7c) |
 | [🛡️ curl-impersonate](https://github.com/lwthiker/curl-impersonate) | Mimic real browser TLS fingerprints to improve compatibility with anti-bot websites |
 | [ai-job-scraper](https://github.com/Kurt-Chan/ai-job-scraper) | ⭐184 —  (MIT) |
+||| [magic-scraper](https://github.com/Abomination81/magic-scraper) | ⭐651 — A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections. (MIT) |
 
 
 ## 🕹️ Browser Automation
@@ -743,6 +745,7 @@
 ||| [StashDock](https://github.com/StashDock/StashDock) | ⭐1.1k — A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension. (AGPL-3.0) |
 ||| [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ⭐2.0k — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). (MIT) |
 ||| [blood-browser](https://github.com/context-dot-dev/blood-browser) | ⭐5.2k — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (MIT) |
+||| [nod](https://github.com/n8n-io/nod) | ⭐8.2k — Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By  (Apache-2.0) |
 
 | [🎮 Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | ⭐**2.2k** — Browser extension that quietly claims every free game for you and adds it to your accounts: **Epic Games** (weekly games, 100%-off sales, free mobile games), **Steam** (free-to-keep, with a minimum review-score filter), **GOG** giveaways, **IndieGala** (incl. the Wheel of Fortune, keys auto-activated) and **Prime Gaming** (claims offers + redeems codes on Amazon/Epic/GOG/Microsoft). Runs on your existing login sessions — no passwords stored; schedules itself on browser start or every 1/6/12 h or daily; lists current + upcoming free games per store, with a **list-only mode** if you just want to pick. Keeps unredeemed codes in the popup to copy. Chrome + Firefox (incl. Firefox for Android; no iOS). 17 languages, 40 open issues. GPL-3.0, TypeScript. (from nexttab reel DgzrgFHvVrK) |
 
@@ -998,6 +1001,7 @@
 ||| [freshbos](https://github.com/wesbos/freshbos) | ⭐325 — Self-hosted invoicing and accounting software for Freshbooks refugees (MIT) |
 | [⛪ myPresenter](https://github.com/blackshrub/myPresenter) | ⭐57 — **Free, open-source church presentation software** (ProPresenter / EasyWorship alternative) built by a church in Jakarta: own GPU-drawn engine (WGPU), lyrics + Bible verses + sermon slides + video across room / stage / stream screens, NDI out for OBS & vMix, 262 animated backgrounds, 22 lyric animations, 101 languages, phone planner (myPlan) and speaker remote for Android/iPhone/browser. **GPL-3.0**, Dart/Flutter, v0.4.32 — ⚠️ **no Linux package** (engine builds on Linux but plays no sound); Windows 10/11 + macOS 13+. Docker run-from-source. (from gittrend.io reel DhY4SWLCOmc) |
 ||| [jetgate](https://github.com/blackshrub/jetgate) | ⭐116 — The fastest web server, complete in one program: load balancer, cache, firewall, web server and certificates. First of 15 in throughput, with the firewall off and on. (LGPL-3.0) |
+||| [syna](https://github.com/usesyna/syna) | ⭐36 — Open source team workspace you host yourself. Pages, databases, whiteboards and chat in one app, with AI answers that cite their sources and an MCP server that respects each person's permissions. (AGPL-3.0) |
 
 ## 🏡 Real Estate & Property Tech
 
