@@ -389,6 +389,7 @@
 ||| [screenshot-to-code](https://github.com/abi/screenshot-to-code) | ⭐81.9k — Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue) (MIT) |
 ||| [hyperbox](https://github.com/daedlock/hyperbox) | ⭐1.5k — Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. (GPL-3.0) |
 ||| [Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | ⭐8.6k — LunaLingo: Live Translation (小月翻译, formerly Luna Translator / Luna 同传) — Real-time speech-to-speech simultaneous interpreting across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live). (Apache-2.0) |
+||| [terminal-zero](https://github.com/RitOnchain/terminal-zero) | ⭐155 — Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 KB page, self-hosts in under 2 MB of RAM. No signup, no API k (MIT) |
 
 
 ## 💻 Coding & AI Development
@@ -751,6 +752,7 @@
 ||| [Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | ⭐2.0k — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). (MIT) |
 ||| [blood-browser](https://github.com/context-dot-dev/blood-browser) | ⭐5.2k — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (MIT) |
 ||| [nod](https://github.com/n8n-io/nod) | ⭐8.2k — Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By  (Apache-2.0) |
+||| [clipmint-app](https://github.com/bennettc1213/clipmint-app) | ⭐171 — Free, open-source AI video clipper (OpusClip alternative). Long video in, captioned vertical clips out. Runs in your browser — web, Windows, macOS, Linux, ChromeOS, Android, iOS. (MIT) |
 
 | [🎮 Free Game Claimer](https://github.com/spin311/epic-free-games-claim) | ⭐**2.2k** — Browser extension that quietly claims every free game for you and adds it to your accounts: **Epic Games** (weekly games, 100%-off sales, free mobile games), **Steam** (free-to-keep, with a minimum review-score filter), **GOG** giveaways, **IndieGala** (incl. the Wheel of Fortune, keys auto-activated) and **Prime Gaming** (claims offers + redeems codes on Amazon/Epic/GOG/Microsoft). Runs on your existing login sessions — no passwords stored; schedules itself on browser start or every 1/6/12 h or daily; lists current + upcoming free games per store, with a **list-only mode** if you just want to pick. Keeps unredeemed codes in the popup to copy. Chrome + Firefox (incl. Firefox for Android; no iOS). 17 languages, 40 open issues. GPL-3.0, TypeScript. (from nexttab reel DgzrgFHvVrK) |
 
@@ -815,6 +817,7 @@
 | [fastsh](https://github.com/QwinkleTee/fastsh) | ⭐1.8k — Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe (MIT) |
 ||| [omega](https://github.com/future-agi/omega) | ⭐2.1k — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) (Apache-2.0) |
 ||| [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | ⭐1.6k — AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponso (MIT) |
+||| [openboard](https://github.com/igorsyrbu/openboard) | ⭐2.3k — A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents. (MIT) |
 
 
 ## 🌐 Public APIs & Resources
@@ -1199,6 +1202,7 @@
 ||| [openui](https://github.com/thesysdev/openui) | ⭐28.3k — The Open Standard for Generative UI (MIT) |
 ||| [Decepticon](https://github.com/BitterSecurity/Decepticon) | ⭐29.4k — Autonomous Hacking Agent for Red Team (Apache-2.0) |
 ||| [spool](https://github.com/ashlrai/spool) | ⭐64 — Open-source software factory. Unify Claude Code, Codex, Gemini, Grok, Devin, Copilot, subscriptions and local/cloud compute to ship verified engineering outcomes faster. (MIT) |
+||| [immersive-section-skill](https://github.com/DanteboIz420/immersive-section-skill) | ⭐344 — Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply. |
 
 
 <div align="center">
